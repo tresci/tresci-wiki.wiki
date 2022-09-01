@@ -1,4 +1,4 @@
-Podstawą zakwalifikowania źródłowego artykułu do takiej lub innej kategorii jest występowanie w nim określonych fraz, sformułowań, nazw własnych i innych konstrukcji językowych. Na podstawie natężenia takich elementów w tekście określamy dziedzinę artykułu (np. motoryzacja, [gry komputerowe](https://gracz.pc.pl/), przestępstwa [z użyciem noża](https://porzadek.org.pl/category/policja-noz) itd.) i jego wymowę (np. rozstania celebrytów).
+Podstawą zakwalifikowania źródłowego artykułu do takiej lub innej kategorii jest występowanie w nim określonych fraz, sformułowań, nazw własnych i innych konstrukcji językowych. Na podstawie natężenia takich elementów w tekście określamy dziedzinę artykułu (np. [motoryzacja](https://moto.biz.pl/), [gry komputerowe](https://gracz.pc.pl/), przestępstwa [z użyciem noża](https://porzadek.org.pl/category/policja-noz) itd.) i jego wymowę (np. [rozstania celebrytów](https://gwiazdy.media.pl/category/kryzysy)).
 
 
 # Co się składa na model
