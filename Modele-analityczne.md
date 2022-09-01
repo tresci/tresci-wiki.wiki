@@ -4,7 +4,7 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 
 1. Dane z kilkuset różnych słowników:
 
-- nazwiska (w większości dziedzin z podziałem na Polaków i obcokrajowców)
+- nazwiska (w większości dziedzin z podziałem na Polaków i obcokrajowców) - np. politycy, sportowcy (z podziałem na dyscypliny), muzycy, aktorzy, znani specjaliści w różnych dziedzinach, znani mordercy z całego świata (również ich pseudonimy)
 - nazwy własne - np. nazwy klubów sportowych, nazwy leków, tytuły filmów z Jamesem Bondem, nazwy zespołów muzycznych, nazwy imprez regionalnych z powiatów w całej Polsce, nazwy technologii wojskowych, modele dronów, marki i modele samochodów itd.
 - słownictwo branżowe w wersji formalnej i potocznej - np. pojęcia z Kodeksu karnego, czy pojęcia związane z giełdą i obrotem aktywami finansowymi
 
