@@ -1,15 +1,50 @@
 Podstawą zakwalifikowania źródłowego artykułu do takiej lub innej kategorii jest występowanie w nim określonych fraz, sformułowań, nazw własnych i innych konstrukcji językowych. Na podstawie natężenia takich elementów w tekście określamy dziedzinę artykułu (np. [motoryzacja](https://moto.biz.pl/), [gry komputerowe](https://gracz.pc.pl/), przestępstwa [z użyciem noża](https://porzadek.org.pl/category/policja-noz) itd.) i jego wymowę (np. [rozstania celebrytów](https://gwiazdy.media.pl/category/kryzysy)).
 
 
-# Co się składa na model
+# Co dokładnie się składa na model
 
-1. Dane z kilkuset różnych słowników:
+Ogólnie rzecz biorąc, model analityczny składa się z części twardej, obejmującej dane słownikowe, oraz miękkiej, czyli fraz i sformułowań typowych dla samego języka polskiego.
 
-- nazwiska (w większości dziedzin z podziałem na Polaków i obcokrajowców) - np. politycy, sportowcy (z podziałem na dyscypliny), muzycy, aktorzy, znani specjaliści w różnych dziedzinach, znani mordercy z całego świata (również ich pseudonimy)
-- nazwy własne - np. nazwy klubów sportowych, nazwy leków, tytuły filmów z Jamesem Bondem, nazwy zespołów muzycznych, nazwy imprez regionalnych z powiatów w całej Polsce, nazwy broni i technologii wojskowych (z podziałem na wykorzystujące je państwa), modele dronów, marki i modele samochodów itd.
-- słownictwo branżowe w wersji formalnej i potocznej - np. pojęcia z Kodeksu karnego, czy pojęcia związane z giełdą i obrotem aktywami finansowymi
+### Dane słownikowe
 
-2. Słownictwo i frazy stosowane w artykułach z różnych dziedzin - np. innym językiem pisze się:
+##### nazwiska
 
-- [artykuły motoryzacyjne](https://moto.biz.pl/) (np. o nowych samochodach), oraz opisy [wypadków samochodowych](https://wypadki.auto.pl/) - mimo że obie dziedziny dotyczą samochodów
-- artykuły o [rozstaniach i kryzysach w związkach celebrytów](https://gwiazdy.media.pl/category/kryzysy), oraz artykuły o [ich udziale w różnego rodzaju konkursach, reality show i innych programach telewizyjnych](https://gwiazdy.media.pl/category/konkursy)
+W większości modeli mamy podział na Polaków i obcokrajowców. Przykładowe słowniki:
+
+- politycy
+- sportowcy (z podziałem na dyscypliny)
+- muzycy
+- aktorzy i inne osoby związane z przemysłem filmowym
+- znani specjaliści w różnych dziedzinach (np. lekarze)
+- osoby zajmujące wysokie stanowiska w różnych branżach (np. kierownictwo policji)
+- znani mordercy z całego świata (również ich pseudonimy, obcokrajowcy z podziałem na kontynenty, a w Europie na kraje)
+
+##### nazwy własne
+
+- nazwy klubów sportowych
+- nazwy leków (z podziałem na typy dolegliwości, np. osobno Remeron i Molnupiravir)
+- tytuły filmów z Jamesem Bondem
+- nazwy znanych zespołów muzycznych
+- nazwy imprez regionalnych z powiatów w całej Polsce
+- nazwy broni i technologii wojskowych (z podziałem na wykorzystujące je państwa)
+- modele dronów
+- marki i modele samochodów
+
+##### słownictwo branżowe
+
+Dla wielu branż w wersji formalnej i potocznej. Przykładowe słowniki:
+
+- pojęcia z Kodeksu karnego (np. klasyfikacja przestępstw)
+- pojęcia z Kodeksu postępowania karnego (np. związane ze składaniem i wiarygodnością zeznań)
+- pojęcia związane ze służbą w formacjach mundurowych
+- pojęcia związane z giełdą, obrotem aktywami finansowymi i analizą techniczną
+- pojęcia związane z opieką i wychowaniem dzieci (z podziałem na wiek)
+
+### słownictwo i frazy stosowane w artykułach z różnych dziedzin
+
+Zupełnie innego języka używa się w artykułach:
+
+- [motoryzacyjnych](https://moto.biz.pl/) (np. o nowych samochodach), oraz opisach [wypadków samochodowych](https://wypadki.auto.pl/) - mimo że obie dziedziny dotyczą samochodów
+- o [rozstaniach i kryzysach w związkach celebrytów](https://gwiazdy.media.pl/category/kryzysy), oraz o ich udziale [w różnego rodzaju konkursach, reality show i innych programach telewizyjnych](https://gwiazdy.media.pl/category/konkursy) - mimo że jedno i drugie może dotyczyć dokładnie tych samych osób
+- pisanych językiem formalnym, językiem jakiejś mniejszości narodowej (np. Śląsk, Kresy), slangiem, albo językiem mającym na celu wywrzeć określony odbiór emocjonalny jakiegoś tematu (np. artykuły [o Islamie](https://porzadek.org.pl/category/islam))
+- pisanych przez osoby o różnym światopoglądzie bądź punkcie widzenia (np. o kwestiach [prywatności w Internecie](https://spolecznosc.payload.pl/category/prywatnosc) inaczej będzie pisał policjant, inaczej dziennikarz OKO.press, a jeszcze inaczej pseudokibic)
