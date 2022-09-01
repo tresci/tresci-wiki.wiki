@@ -8,4 +8,7 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - nazwy własne - np. nazwy klubów sportowych, nazwy leków, tytuły filmów z Jamesem Bondem, nazwy zespołów muzycznych, nazwy imprez regionalnych z powiatów w całej Polsce, nazwy technologii wojskowych, modele dronów, marki i modele samochodów itd.
 - słownictwo branżowe w wersji formalnej i potocznej - np. pojęcia z Kodeksu karnego, czy pojęcia związane z giełdą i obrotem aktywami finansowymi
 
-2. Słownictwo i frazy stosowane w artykułach z różnych dziedzin - np. innym językiem pisze się [artykuły motoryzacyjne](https://moto.biz.pl/) (np. o nowych samochodach), a innym opisy [wypadków samochodowych](https://wypadki.auto.pl/) - mimo że obie dziedziny dotyczą samochodów.
+2. Słownictwo i frazy stosowane w artykułach z różnych dziedzin - np. innym językiem pisze się:
+
+- [artykuły motoryzacyjne](https://moto.biz.pl/) (np. o nowych samochodach), oraz opisy [wypadków samochodowych](https://wypadki.auto.pl/) - mimo że obie dziedziny dotyczą samochodów
+- artykuły o [rozstaniach i kryzysach w związkach celebrytów](https://gwiazdy.media.pl/category/kryzysy), oraz artykuły o [ich udziale w różnego rodzaju konkursach, reality show i innych programach telewizyjnych](https://gwiazdy.media.pl/category/konkursy)
