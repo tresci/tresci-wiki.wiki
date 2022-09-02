@@ -56,9 +56,23 @@ Jak widać, "Tuska" nawet nie występuje jako reguła podstawowa, gdyż bez doda
 itd.
 
 
-- dodatkowo wiele konkretnych konstrukcji językowych utrudnia analizę tekstu - np. same nazwiska kobiet uniemożliwiają rozróżnienie dopełniacza od biernika [zweryfikować nazwy przypadków], np. [Annę] Lewandowską vs [z Anną] Lewandowską
+## Krótkie, jednoczłonowe i mało charakterystyczne nazwy własne
+
+Idealnym przykładem jest znany zespół muzyczny Queen, którego w zasadzie nie ma sensu próbować dopasowywać po samej nazwie. Oczywiście dłuższe teksty zawierają często np. nazwiska członków zespołu, albo tytuły znanych piosenek - wszystko to jednak utrudnia, a czasem wręcz uniemożliwia prawidłowe rozpoznanie kontekstu.
+
+Przykładowo, artykuł może wspominać o kontrowersjach wokół teledysku do utworu ["The Show Must Go On"](https://www.youtube.com/watch?v=t99KH0TR-J4), ale tematem przewodnim artykułu może być jak najbardziej pozytywna informacja o zbliżającym się koncercie i dostępności biletów.
 
 
-- zbyt krótkie nazwy własne, np. zespół Queen
-- nazwy własne zapisywane z apostrofami, myślnikami lub spacjami - np. zespół Guns'n'Roses, nazwiska Jankowska-Cieślak ale już Gąsienica Makowski - zwłaszcza jeśli nałożymy na to odmianę przez przypadki, nazwiska [typu Ursula von der Leyen](https://pl.sawakinome.com/articles/words/difference-between-von-and-van-3.html) (bywają skracane i odmieniane na wiele sposobów), podwójne imiona typu Jean-Claude Juncker (kwestia, czy odmiana ma dotyczyć tylko ostatniego członu imienia, czy wszystkich członów - [Jeana-Claude'a](https://amu.edu.pl/nauka/popularyzacja-nauki/wyklady-otwarte/wyklady-otwarte-prof.-jeana-claudea-kaufmanna) vs [Jean-Claude'a](https://pl.wikipedia.org/wiki/Komisja_Jean-Claude%E2%80%99a_Junckera))
-- nietypowe znaki diakrytyczne, np. przy niektórych znakach ukraińskich, funkcja preg_match przestaje prawidłowo działać - trzeba uważać, co się dodaje do słowników, szczególnie w kontekście wojny Rosja-Ukraina i ukraińskich technologii wojskowych
+## Nazwy własne zapisywane z apostrofami, myślnikami lub spacjami
+
+Przykłady:
+
+- zespół [Guns N' Roses](https://pl.wikipedia.org/wiki/Guns_N%E2%80%99_Roses), w Polsce często błędnie zapisywany jako Guns'n'Roses, lub w jeszcze innej formie
+- nazwiska Jankowska-Cieślak ale już Gąsienica Makowski - jakiej formy się spodziewać? jak obsłużyć formę ze spacją, gdy pomiędzy członami następuje koniec linii?
+- zagraniczne nazwiska z sufiksami pomiędzy imieniem a pierwszym członem nazwiska, np. [Ursula von der Leyen](https://pl.sawakinome.com/articles/words/difference-between-von-and-van-3.html) (bywają skracane i odmieniane na wiele sposobów) - które człony odmieniają się przez przypadki bądź cokolwiek innego?
+- zagraniczne podwójne imiona typu Jean-Claude - odmiana ma dotyczyć tylko ostatniego członu imienia, czy wszystkich członów? np. [Jeana-Claude'a](https://amu.edu.pl/nauka/popularyzacja-nauki/wyklady-otwarte/wyklady-otwarte-prof.-jeana-claudea-kaufmanna) vs [Jean-Claude'a](https://pl.wikipedia.org/wiki/Komisja_Jean-Claude%E2%80%99a_Junckera))
+
+
+## Nietypowe znaki diakrytyczne
+
+Przy niektórych znakach ukraińskich, funkcje PHP preg_match i preg_match_all przestają prawidłowo działać - trzeba uważać, co się dodaje do słowników, szczególnie w kontekście wojny Rosja-Ukraina i ukraińskich technologii wojskowych
