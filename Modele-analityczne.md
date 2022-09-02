@@ -21,9 +21,10 @@ W większości modeli mamy podział na Polaków i obcokrajowców. Przykładowe s
 
 ##### nazwy własne
 
+- nazwy firm
 - nazwy klubów sportowych
 - nazwy leków (z podziałem na typy dolegliwości, np. osobno Remeron i Molnupiravir)
-- tytuły filmów z Jamesem Bondem
+- tytuły filmów i seriali z podziałem na gatunki (np. filmy z Jamesem Bondem)
 - nazwy znanych zespołów muzycznych
 - nazwy imprez regionalnych z powiatów w całej Polsce
 - nazwy broni i technologii wojskowych (z podziałem na wykorzystujące je państwa)
