@@ -15,7 +15,7 @@ W większości modeli mamy podział na Polaków i obcokrajowców. Przykładowe s
 - sportowcy (z podziałem na dyscypliny)
 - muzycy
 - aktorzy i inne osoby związane z przemysłem filmowym
-- znani specjaliści w różnych dziedzinach (np. lekarze)
+- znani specjaliści w różnych dziedzinach (np. lekarze wypowiadający się w mediach)
 - osoby zajmujące wysokie stanowiska w różnych branżach (np. kierownictwo policji)
 - znani mordercy z całego świata (również ich pseudonimy, obcokrajowcy z podziałem na kontynenty, a w Europie na kraje)
 
