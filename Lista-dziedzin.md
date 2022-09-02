@@ -39,6 +39,8 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 
 ### Zdrowie fizyczne
 
+Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
+
 - Covid-19
 - nowotwory
 - cukrzyca
