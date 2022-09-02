@@ -47,7 +47,7 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 
 ### Finanse
 
-- giełda
+- giełda (elementarne słownictwo, ale też [gotowe analizy](https://covid.co.pl/analiza-premium-spolki-pinterest-niedocenione-social-media-123455.html))
 - podatki
 - kredyty i waluty
 - zatrudnienie i dochody
