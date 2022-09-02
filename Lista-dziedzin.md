@@ -10,46 +10,6 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - wydarzenia muzyczne
 - konkursy, programy reality show i inne celebryckie
 
-### Finanse
-
-- giełda
-- podatki
-- kredyty i waluty
-- zatrudnienie i dochody
-- strefa euro
-- polityka ekonomiczna
-- inflacja
-
-### Gry komputerowe
-
-- konsole Sony/Microsoft/Nintendo/inne
-- gry Rockstar: Grand Theft Auto, Red Dead Redemption, May Payne i inne
-- tytuły znanych gier
-
-### Hardware
-
-- telefony i tablety
-- zegarki i opaski sportowe
-- aparaty fotograficzne
-- karty graficzne do gier
-- odkurzacze samobieżne
-- nagłośnienie audiofilskie
-- rowery
-
-### IT i bezpieczeństwo
-
-- narzędzia podsłuchowe typu Pegasus/Predator
-- starsze narzędzia polskich służb (np. Moniuszko) i związane z nimi tematy
-- cywilne narzędzia śledcze i podsłuchowe
-- phishing i oszustwa w Internecie
-- kwestie związane z prywatnością
-- ransomware
-- tematy związane z szyfrowaniem danych i dysków
-- sieć Tor
-- wycieki i kradzieże danych
-- drony
-- słownictwo bardziej techniczne, np. exploity, podatności, techniki ataku itp.
-
 ### Kobieta
 
 - moda
@@ -79,17 +39,64 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 
 ### Zdrowie fizyczne
 
-- Covid
+- Covid-19
 - nowotwory
 - cukrzyca
 - choroby układu pokarmowego
 - tematy związane z NFZ
+
+### Finanse
+
+- giełda
+- podatki
+- kredyty i waluty
+- zatrudnienie i dochody
+- strefa euro
+- polityka ekonomiczna
+- inflacja
+
+### Gry komputerowe
+
+- konsole Sony/Microsoft/Nintendo/inne
+- gry Rockstar: Grand Theft Auto, Red Dead Redemption, May Payne i inne
+- tytuły znanych gier
+
+### Hardware
+
+- telefony i tablety
+- zegarki i opaski sportowe
+- aparaty fotograficzne
+- karty graficzne do gier
+- odkurzacze samobieżne
+- nagłośnienie audiofilskie
+- rowery
 
 ### Motoryzacja
 
 - marki samochodów
 - polscy dealerzy
 - tematy związane z samochodami elektrycznymi
+
+### IT i bezpieczeństwo
+
+- narzędzia podsłuchowe typu Pegasus/Predator
+- starsze narzędzia polskich służb (np. Moniuszko) i związane z nimi tematy
+- cywilne narzędzia śledcze i podsłuchowe
+- phishing i oszustwa w Internecie
+- kwestie związane z prywatnością
+- ransomware
+- tematy związane z szyfrowaniem danych i dysków
+- sieć Tor
+- wycieki i kradzieże danych
+- drony
+- słownictwo bardziej techniczne, np. exploity, podatności, techniki ataku itp.
+
+### Kryptowaluty
+
+- nazwy walut
+- nazwy giełd
+- pojęcia związane z kopaniem kryptowalut
+- pojęcia związane z NFT
 
 ### Przestępczość
 
@@ -160,13 +167,6 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - technologie wojskowe USA, polskie, rosyjskie, ukraińskie i inne
 - różne pojęcia związane z wojną na Ukrainie
 - tematy związane z II wojną światową
-
-### Kryptowaluty
-
-- nazwy walut
-- nazwy giełd
-- pojęcia związane z kopaniem kryptowalut
-- pojęcia związane z NFT
 
 ### Islam
 
