@@ -207,3 +207,4 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - parodie, humor, kabarety
 - meble domowe
 - HR
+- rozwój kariery zawodowej
