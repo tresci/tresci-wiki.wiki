@@ -1,8 +1,21 @@
-Zastanawiałeś się zapewne, dlaczego jest tyle różnych usług analizujących strukturę tekstu w języku angielskim. Oczywiście, jedną z przyczyn jest wielkość rynku USA, a tak naprawdę światowego - usługa z interfejsem w języku angielskim, operująca na języku angielskim, jest w stanie dotrzeć do kilku miliardów osób z całego świata, gdy identyczna usługa w innym języku jest efektywnie ograniczona tylko do swojego kraju, oraz niewielkiej liczby emigrantów.
+Zastanawiałeś się zapewne, dlaczego jest tyle różnych usług analizujących strukturę tekstu w języku angielskim.
+
+Jedną z głównych przyczyn jest wielkość rynku USA, a tak naprawdę światowego - usługa z interfejsem w języku angielskim, operująca na języku angielskim, jest w stanie dotrzeć do kilku miliardów osób z całego świata, gdy identyczna usługa w innym języku jest efektywnie ograniczona tylko do swojego kraju, oraz niewielkiej liczby emigrantów. A to w oczywisty sposób przekłada się na wyniki finansowe.
 
 Ale jest też drugi powód. Język angielski jest relatywnie łatwy do analizy semantycznej podczas, gdy np. język polski jest jednym z trudniejszych.
 
+Jakie są największe problemy i wyzwania przy analizie języka polskiego? Oto nasz subiektywny ranking.
 
+## Odmiana przez przypadki - po raz pierwszy
+
+A właściwie odmiana różnych części zdania przez przypadki, liczby, rodzaje, czasy, formę czynną i bierną - wszystko to wymusza konstruowanie wielu reguł dla dokładnie tego samego obiektu.
+
+, formę czynną i bierną, czasy
+
+rodzaje, liczby, osoby, strony, tryby i czasy
+
+
+## Odmiana przez przypadki - po raz drugi
 
 - odmiana przez przypadki, liczby i inne rzeczy wymusza w bardzo wielu przypadkach konstruowanie wielu reguł dla tego samego wyrażenia, rzeczy, osoby itp. - dodatkowo wiele konkretnych konstrukcji językowych utrudnia analizę tekstu - np. same nazwiska kobiet uniemożliwiają rozróżnienie dopełniacza od biernika [zweryfikować nazwy przypadków], np. [Annę] Lewandowską vs [z Anną] Lewandowską
 - zbyt krótkie nazwy własne, np. zespół Queen
