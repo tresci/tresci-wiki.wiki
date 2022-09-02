@@ -156,6 +156,8 @@ Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](h
 
 ### Tematy stricte regionalne
 
+Strona demonstracyjna: [moj.powiat.pl](https://moj.powiat.pl/)
+
 - polityka regionalna
 - sport regionalny
 - przetargi
@@ -166,6 +168,8 @@ Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](h
    - uroczystości ogólnopolskie, np. Święto Wojska Polskiego
 
 ### Sport
+
+Strona demonstracyjna: [sport.media.pl](https://sport.media.pl/)
 
 - piłka nożna
 - siatkówka
@@ -186,6 +190,8 @@ Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](h
 
 ### Wojsko i wojna
 
+Strona demonstracyjna: [ukraina.co.pl](https://ukraina.co.pl/)
+
 - technologie wojskowe USA, polskie, rosyjskie, ukraińskie i inne
 - różne pojęcia związane z wojną na Ukrainie
 - tematy związane z II wojną światową
@@ -205,6 +211,8 @@ Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](h
 - klęski żywiołowe
 
 ### Edukacja i nauka
+
+Strona demonstracyjna: [edukacja.co.pl](https://edukacja.co.pl/)
 
 - tematy związane ze ścieżką edukacyjną (typy szkół, poziomy wykształcenia, egzaminy)
 - tematy związane z karierą na uczelni wyższej
