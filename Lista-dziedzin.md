@@ -2,6 +2,8 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 
 ### Celebryci
 
+Strona demonstracyjna: [gwiazdy.media.pl](https://gwiazdy.media.pl/)
+
 - polscy i zagraniczni
 - muzycy
 - aktorzy i inne osoby związane z przemysłem filmowym
@@ -11,6 +13,8 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - konkursy, programy reality show i inne celebryckie
 
 ### Kobieta
+
+Strona demonstracyjna: [kobieta.co.pl](https://kobieta.co.pl/)
 
 - moda
 - uroda
@@ -24,6 +28,8 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - podział na grupy wiekowe: ciąża, niemowlak, małe dziecko, przedszkole, szkoła, nastolatek
 
 ### Zdrowie psychiczne
+
+Strona demonstracyjna: [autyzmforum.pl](https://autyzmforum.pl/)
 
 - Zespół Aspergera i spektrum autyzmu
 - autyzm
@@ -49,6 +55,8 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 
 ### Finanse
 
+Strony demonstracyjne: [gieldowe.media.pl](https://gieldowe.media.pl/) i [gospodarka.sos.pl](https://gospodarka.sos.pl/)
+
 - giełda (elementarne słownictwo, ale też [gotowe analizy](https://covid.co.pl/analiza-premium-spolki-pinterest-niedocenione-social-media-123455.html))
 - podatki
 - kredyty i waluty
@@ -59,11 +67,15 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 
 ### Gry komputerowe
 
+Strona demonstracyjna: [gracz.pc.pl](https://gracz.pc.pl/)
+
 - konsole Sony/Microsoft/Nintendo/inne
 - gry Rockstar: Grand Theft Auto, Red Dead Redemption, May Payne i inne
 - tytuły znanych gier
 
 ### Hardware
+
+Strona demonstracyjna: [telefony.co.pl](https://telefony.co.pl/)
 
 - telefony i tablety
 - zegarki i opaski sportowe
@@ -75,11 +87,15 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 
 ### Motoryzacja
 
+Strona demonstracyjna: [moto.biz.pl](https://moto.biz.pl/)
+
 - marki samochodów
 - polscy dealerzy
 - tematy związane z samochodami elektrycznymi
 
 ### IT i bezpieczeństwo
+
+Strona demonstracyjna: [spolecznosc.payload.pl](https://spolecznosc.payload.pl/)
 
 - narzędzia podsłuchowe typu Pegasus/Predator
 - starsze narzędzia polskich służb (np. Moniuszko) i związane z nimi tematy
@@ -102,6 +118,8 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 
 ### Przestępczość
 
+Strona demonstracyjna: [porzadek.org.pl](https://porzadek.org.pl/)
+
 - incydenty z bronią palną
 - incydenty z nożem
 - znani mordercy (od połowy XIX wieku do wydarzeń bieżących, z podziałem na morderców seryjnych, masowych i innych, oraz kontynenty i kraje)
@@ -115,6 +133,8 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 - alarmy bombowe
 
 ### Polityka
+
+Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](https://smerfy.eu/)
 
 - krajowa (ogólna)
 - lokalna (regionalna)
