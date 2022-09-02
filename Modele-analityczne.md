@@ -43,7 +43,10 @@ Dla wielu branż w wersji formalnej i potocznej. Przykładowe słowniki:
 
 ### słownictwo i frazy stosowane w artykułach z różnych dziedzin
 
-Zupełnie innego języka używa się w artykułach:
+- frazy ogólne, wskazujący na czynności opisywane w artykule
+- frazy wskazujące na przekaz emocjonalny
+
+Przykładowo, zupełnie innego języka używa się w artykułach:
 
 - [motoryzacyjnych](https://moto.biz.pl/) (np. o nowych samochodach), oraz opisach [wypadków samochodowych](https://wypadki.auto.pl/) - mimo że obie dziedziny dotyczą samochodów
 - o [rozstaniach i kryzysach w związkach celebrytów](https://gwiazdy.media.pl/category/kryzysy), oraz o ich udziale [w różnego rodzaju konkursach, reality show i innych programach telewizyjnych](https://gwiazdy.media.pl/category/konkursy) - mimo że jedno i drugie może dotyczyć dokładnie tych samych osób
