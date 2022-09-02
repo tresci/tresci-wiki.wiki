@@ -60,7 +60,7 @@ itd.
 
 Idealnym przykładem jest znany zespół muzyczny Queen, którego w zasadzie nie ma sensu próbować dopasowywać po samej nazwie. Oczywiście dłuższe teksty zawierają często np. nazwiska członków zespołu, albo tytuły znanych piosenek - wszystko to jednak utrudnia, a czasem wręcz uniemożliwia prawidłowe rozpoznanie kontekstu.
 
-Przykładowo, artykuł może wspominać o kontrowersjach wokół teledysku do utworu ["The Show Must Go On"](https://www.youtube.com/watch?v=t99KH0TR-J4), ale tematem przewodnim artykułu może być jak najbardziej pozytywna informacja o zbliżającym się koncercie i dostępności biletów.
+Przykładowo, tekst może wspominać o kontrowersjach wokół teledysku do utworu ["The Show Must Go On"](https://www.youtube.com/watch?v=t99KH0TR-J4), albo o tym że pierwotny wokalista nie żyje, ale tematem przewodnim artykułu może być jak najbardziej pozytywna informacja o zbliżającym się koncercie i dostępności biletów.
 
 
 ## Nazwy własne zapisywane z apostrofami, myślnikami lub spacjami
@@ -73,6 +73,8 @@ Przykłady:
 - zagraniczne podwójne imiona typu Jean-Claude - odmiana ma dotyczyć tylko ostatniego członu imienia, czy wszystkich członów? np. [Jeana-Claude'a](https://amu.edu.pl/nauka/popularyzacja-nauki/wyklady-otwarte/wyklady-otwarte-prof.-jeana-claudea-kaufmanna) vs [Jean-Claude'a](https://pl.wikipedia.org/wiki/Komisja_Jean-Claude%E2%80%99a_Junckera))
 
 
-## Nietypowe znaki diakrytyczne
+## Nietypowe znaki diakrytyczne i błędy w narzędziach
 
-Przy niektórych znakach ukraińskich, funkcje PHP preg_match i preg_match_all przestają prawidłowo działać - trzeba uważać, co się dodaje do słowników, szczególnie w kontekście wojny Rosja-Ukraina i ukraińskich technologii wojskowych
+Przy niektórych znakach rosyjskich i ukraińskich, funkcje języka PHP [`preg_match`](https://www.php.net/preg_match) i [`preg_match_all`](https://www.php.net/preg_match_all) przestają prawidłowo działać - np. jeśli wyrażenie regularne zawierać będzie słowa посольством Росії, wówczas jego dalsza część (po prawej stronie) nie będzie prawidłowo dopasowywana, jeśli analizowany tekst ma kodowanie UTF-8.
+
+Dlatego też trzeba uważać i ręcznie weryfikować, jakie dane ze słowników zewnętrznych dodaje się do modelu analitycznego, szczególnie w kontekście wojny Rosja-Ukraina i ukraińskich technologii wojskowych.
