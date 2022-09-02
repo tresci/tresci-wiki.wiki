@@ -63,7 +63,7 @@ Idealnym przykładem jest znany zespół muzyczny Queen, którego w zasadzie nie
 Przykładowo, tekst może wspominać o kontrowersjach wokół teledysku do utworu ["The Show Must Go On"](https://www.youtube.com/watch?v=t99KH0TR-J4), albo o tym że pierwotny wokalista nie żyje, ale tematem przewodnim artykułu może być jak najbardziej pozytywna informacja o zbliżającym się koncercie i dostępności biletów.
 
 
-## Nazwy własne zapisywane z apostrofami, myślnikami lub spacjami
+## Wieloczłonowe nazwy własne, zapisywane z apostrofami, myślnikami lub spacjami
 
 Przykłady:
 
