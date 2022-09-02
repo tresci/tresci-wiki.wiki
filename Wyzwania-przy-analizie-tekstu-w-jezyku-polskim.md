@@ -77,4 +77,4 @@ Przykłady:
 
 Przy niektórych znakach rosyjskich i ukraińskich, funkcje języka PHP [`preg_match`](https://www.php.net/preg_match) i [`preg_match_all`](https://www.php.net/preg_match_all) przestają prawidłowo działać - np. jeśli wyrażenie regularne zawierać będzie słowa посольством Росії, wówczas jego dalsza część (po prawej stronie) nie będzie prawidłowo dopasowywana, jeśli analizowany tekst ma kodowanie UTF-8.
 
-Dlatego też trzeba uważać i ręcznie weryfikować, jakie dane ze słowników zewnętrznych dodaje się do modelu analitycznego, szczególnie w kontekście wojny Rosja-Ukraina i ukraińskich technologii wojskowych.
+Dlatego też trzeba uważać i ręcznie weryfikować, jakie dane ze słowników zewnętrznych dodaje się do [modelu analitycznego](Modele-analityczne), szczególnie w kontekście wojny Rosja-Ukraina i ukraińskich technologii wojskowych.
