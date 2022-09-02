@@ -14,9 +14,9 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 
 - moda
 - uroda
-- gotowanie
+- gotowanie i zdrowe odżywianie
 - prowadzenie domu
-- seks i związki (z perspektywy kobiety i mężczyzny)
+- seks i związki (teksty z perspektywy kobiety i mężczyzny)
 
 ### Dzieci
 
