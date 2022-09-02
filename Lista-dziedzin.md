@@ -36,6 +36,20 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - nagłośnienie audiofilskie
 - rowery
 
+### IT i bezpieczeństwo
+
+- narzędzia podsłuchowe typu Pegasus/Predator
+- starsze narzędzia polskich służb (np. Moniuszko) i związane z nimi tematy
+- cywilne narzędzia śledcze i podsłuchowe
+- phishing i oszustwa w Internecie
+- kwestie związane z prywatnością
+- ransomware
+- tematy związane z szyfrowaniem danych i dysków
+- sieć Tor
+- wycieki i kradzieże danych
+- drony
+- słownictwo bardziej techniczne, np. exploity, podatności, techniki ataku itp.
+
 ### Kobieta
 
 - moda
@@ -90,3 +104,74 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - wypadki samochodowe i "drogówka"
 - pożary i zdarzenia z udziałem straży pożarnej
 - alarmy bombowe
+
+### Polityka
+
+- krajowa (ogólna)
+- lokalna (regionalna)
+- zagraniczna
+- ekologiczna
+- energetyczna
+- sądownictwo (Fundusz Sprawiedliwości, Trybunał Konstytucyjny, dublerzy, pytania prejudycjalne, Izba Dyscyplinarna, pieniądze z KPO)
+- Smoleńsk i okoliczne tematy (pancerna brzoza, miesięcznice, Macierewicz, nazwy różnych mechanizmów w samolotach i na lotniskach, raport Laska itd.)
+- wybory, nastroje i sondaże
+- dodatkowo na bieżąco aktualizowana lista bieżących tematów politycznych, np.:
+   - podręcznik Historia i Teraźniejszość
+   - Campus Polska Przyszłości
+   - 500+
+   - kompromis aborcyjny
+   - 4-dniowy tydzień pracy
+   - zatrucie Odry
+   - komisja ds. pedofilii
+   - reparacje od Niemiec
+
+### Tematy stricte regionalne
+
+- polityka regionalna
+- sport regionalny
+- przetargi
+- remonty dróg
+- lokalne imprezy i obchody uroczystości
+   - powtarzalne, ale o lokalnej specyfice, np. dożynki
+   - specyficzne dla poszczególnych powiatów i gmin, np. Bieg Dzika
+   - uroczystości ogólnopolskie, np. Święto Wojska Polskiego
+
+### Sport
+
+- piłka nożna
+- siatkówka
+- koszykówka
+- football amerykański
+- tenis
+- narciarstwo i sporty zimowe
+- sporty walki (boks, MMA)
+- kolarstwo
+- formuła 1 i inne wyścigi samochodowe
+- gonitwy konne
+- lekkoatletyka
+- sporty wodne
+- igrzyska olimpijskie
+- sport regionalny
+- wszystko z podziałem na Polskę i inne kraje, oraz wychwytywaniem nazwisk sportowców i klubów
+- słowniki nazwisk liczących się sportowców, również z ubiegłych lat
+
+### Wojsko i wojna
+
+- technologie wojskowe USA, polskie, rosyjskie, ukraińskie i inne
+- różne pojęcia związane z wojną na Ukrainie
+- tematy związane z II wojną światową
+
+### Kryptowaluty
+
+- nazwy walut
+- nazwy giełd
+- pojęcia związane z kopaniem kryptowalut
+- pojęcia związane z NFT
+
+### Islam
+
+- tematy związane z wiarą
+- tematy związane z małym i wielkim dżihadem
+- zamachy na WTC
+- inne zamachy i zamachowcy
+- państwo islamskie (ISIS)
