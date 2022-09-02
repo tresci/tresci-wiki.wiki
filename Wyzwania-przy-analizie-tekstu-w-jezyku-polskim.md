@@ -31,7 +31,7 @@ Jak widać, szczególnie w przypadku nazwisk kobiecych, forma jest zawarta w odm
 
 Tracimy cały kontekst. Oczywiście człowiek nadal bez problemu zrozumie każdy wariant - ale automat będzie musiał "strzelać" i nie zawsze zrobi to prawidłowo.
 
-Jeszcze trudniej robi się, gdy chcemy zamienić jedno nazwisko na drugie, np. Donalda Tuska na [Papę Smerfa](https://smerfy.eu/papa-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html). Dopóki przepisujemy imię i nazwisko, sprawę załatwiają 4 reguły i 1 wyjątek:
+Jeszcze trudniej robi się, gdy chcemy zamienić jedno nazwisko na drugie, np. [Donalda Tuska](https://polityka.co.pl/tusk-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html) na [Papę Smerfa](https://smerfy.eu/papa-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html). Dopóki przepisujemy imię i nazwisko, sprawę załatwiają 4 reguły i 1 wyjątek:
 
 - Donald Tusk -> Papa Smerf
 - **Donalda** Tuska -> **Papy** Smerfa
