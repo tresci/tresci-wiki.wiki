@@ -175,3 +175,35 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 - zamachy na WTC
 - inne zamachy i zamachowcy
 - państwo islamskie (ISIS)
+
+### Pogoda i klimat
+
+- zagadnienia letnie i zimowe
+- ostrzeżenia o niebezpiecznych warunkach
+- klęski żywiołowe
+
+### Edukacja i nauka
+
+- tematy związane ze ścieżką edukacyjną (typy szkół, poziomy wykształcenia, egzaminy)
+- tematy związane z karierą na uczelni wyższej
+- sformułowania typowe dla artykułów popularno-naukowych i newsów o dokonaniach naukowych
+- kosmos i astronomia
+- ekologia (podstawy)
+- archeologia (podstawy)
+
+### Budownictwo
+
+- inwestycje
+- papierologia
+- architektura
+- aranżacja wnętrz
+- tematy budowlane-wykonawcze
+
+### Modele w budowie
+
+- zwierzęta
+- religia
+- historia
+- parodie, humor, kabarety
+- meble domowe
+- HR
