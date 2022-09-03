@@ -142,7 +142,7 @@ Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](h
 - ekologiczna
 - energetyczna
 - sądownictwo (Fundusz Sprawiedliwości, Trybunał Konstytucyjny, dublerzy, pytania prejudycjalne, Izba Dyscyplinarna, pieniądze z KPO)
-- Smoleńsk i okoliczne tematy (pancerna brzoza, miesięcznice, Macierewicz, nazwy różnych mechanizmów w samolotach i na lotniskach, raport Laska itd.)
+- Smoleńsk i okoliczne tematy (pancerna brzoza, miesięcznice, Macierewicz, nazwy różnych mechanizmów pojawiających się w dyskusjach typu EGPWS czy ATM-QAR, raport Laska itd.)
 - wybory, nastroje i sondaże
 - dodatkowo na bieżąco aktualizowana lista bieżących tematów politycznych, np.:
    - podręcznik Historia i Teraźniejszość
