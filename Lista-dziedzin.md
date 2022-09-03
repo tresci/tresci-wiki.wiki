@@ -145,8 +145,8 @@ Strony demonstracyjne: [polityka.co.pl](https://polityka.co.pl/) i [smerfy.eu](h
 - Smoleńsk i okoliczne tematy:
    - Antoni Macierewicz, jego kolejne teorie i komisje, pancerna brzoza, parówki itp.
    - nazwy różnych mechanizmów pojawiających się w dyskusjach typu EGPWS czy ATM-QAR
-   - raport Laska
-   - miesięcznice i wpływ na późniejszą politykę
+   - kolejne komisje, raporty i publikacje
+   - miesięcznice i wpływ katastrofy na późniejszą politykę bieżącą
    - twórczość filmowa związana ze Smoleńskiem
 - wybory, nastroje i sondaże
 - dodatkowo na bieżąco aktualizowana lista bieżących tematów politycznych, np.:
