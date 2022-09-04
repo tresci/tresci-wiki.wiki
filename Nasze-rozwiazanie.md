@@ -101,6 +101,34 @@ Dzięki temu, jeśli chcesz zacząć eksperymenty z układem strony jeszcze prze
    - podstawą są klastry tematyczne kategorii (np. kategorie [Pozostały hardware](https://telefony.co.pl/), [Motoryzacja](https://moto.biz.pl/) i [Wyścigi](https://sport.media.pl/category/wyscigi) są w tym samym klastrze)
    - [artykuły](https://telefony.co.pl/targi-ifa-2022-w-berlinie-bez-zaskoczen-ale-sporo-udanych-rozwiazan-relacja-z-targow-berlinskich-wsz-129090.html) zawierają dwie osobne sekcje linków: Powiązane (inne artykuły z tej samej kategorii) i Polecane (artykuły z innych stron w ramach klastra tematycznego)
 
+6. Dodaliśmy tryb "restricted", czyli bardzo uproszczony tryb strony ([przykład](https://niezlyogien.pl/)) - strona taka ma:
+
+   - trwale wyłączone oba sidebary
+   - schowane nazwy kategorii (w założeniu większość takich stron pokazuje tylko jedną kategorię, mamy tylko 2 wyjątki)
+   - slider ze zdjęciami poszerzony na całą szerokość strony
+
+7. Dla pozostałych stron dodaliśmy możliwość wyłączania widgetów na prawym sidebarze (wyłączany jest nie tylko widok widgetu, ale również wyciąganie danych do niego).
+
+8. Poszczególne artykuły są pokazywane na podstawie szeregu kryteriów jakościowych i kierunkowych:
+
+   - dla każdego kryterium możliwa biała lub czarna lista
+   - np. na stronie głównej pomijane są artykuły bez zdjęć, oraz źródła, dla których zostały zidentyfikowane zabezpieczenia przez hotlinkowaniem zdjęć, lub inne problemy techniczne
+   - możliwe jest tworzenie list źródeł spełniających określone założenia (np. tylko strony prorosyjskie, albo strony z obrazkami bardzo niskiej jakości) i podpinanie ich jako czarne lub białe listy 
+
+9. Cały kod do obsługi wyszukiwania artykułów z klasy `SiteController` został przeniesiony do dedykowanej klasy, która obsługuje wspomniane wyżej dodatkowe funkcjonalności. To jest przypuszczalnie największa z naszych zmian, z punktu widzenia ilości zmienionych linii kodu.
+
+10. Napisany na nowo mechanizm przepisywania artykułów:
+
+   - przepisywanie następuje już na etapie zwracania wyniku zapytania SQL, a więc działa też w trybach RSS, sitemap, wyszukiwarce i wszystkich innych
+   - przepisywanie jest też robione na etapie powiadamiania o nowych artykułach, podczas ich importu
+   - do poszczególnych stron możliwe jest podłączanie różnych słowników przekształceń, np. [tutaj](https://polityka.co.pl/) jest słownik podstawowy, a [tutaj](https://smerfy.eu/) smerfowy
+   - same słowniki mają nadal identyczny format jak w InBefore, możesz więc użyć pliku `site/plugins/article-rewriter/dict/English.php` jako przykładu
+
+11. Dodaliśmy obsługę strony-konsoli do łatwej moderacji treści:
+
+   - widoczne są wszystkie kategorie
+   - można ad hoc włączać i wyłączać widoczność artykułów z poszczególnych kategorii i źródeł
+
 
 ### warstwa systemowa
 
