@@ -100,3 +100,21 @@ Pomiędzy maszynami uruchomiona jest replikacja bazy danych, dzięki czemu z mas
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
 
 Klienci końcowi, oraz crawlery wyszukiwarek, łączą się wyłącznie do maszyny 2. Maszyny 1 i 2 nie są w żaden sposób powiązane nazwami domen ani adresami IP.
+
+### wymagania systemowe
+
+Dzięki bardzo niewielkiej liczbie zmian w raz zindeksowanych treściach, a dzięki temu, bardzo skutecznemu buforowaniu danych, wymagania odnośnie serwera są bardzo niskie. W tej chwili:
+
+- ponad 20 stron demonstracyjnych
+- importer
+- różne integracje zewnętrzne
+- niniejsza strona
+- i jeszcze kilka narzędzi zewnętrznych
+
+bez problemu działają:
+
+- na 2 vCPU i 4 GB RAM
+- dokładnie na modelu CX21 w [Hetzner Cloud](https://www.hetzner.com/cloud?country=pl) (koszt € 6.58 brutto miesięcznie)
+- ze średnim loadem na poziomie 0.3
+
+Po przełączeniu liczników odwiedzin z trybu online na zliczanie ich z logów Nginx, 1 instancja CX41 (4 vCPU, 16 GB RAM, € 21.41 brutto miesięcznie) powinna być w stanie obsłużyć ruch z całej Polski.
