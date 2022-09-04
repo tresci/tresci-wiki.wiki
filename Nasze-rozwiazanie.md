@@ -80,12 +80,23 @@ Dzięki temu, jeśli chcesz zacząć eksperymenty z układem strony jeszcze prze
 
 ### warstwa systemowa
 
+Całość działa na standardowym Ubuntu 22.04 LTS (albo starszej wersji, minimalnie 18.04) i używa klasycznych technologii linuxowych:
 
+- Apache+PHP - jako serwer aplikacji
+- Nginx+certbot - jako proxy terminujące SSL
+- MySQL - jako baza danych (może być dowolna inna wersja: MariaDB, Percona)
+- memcached
 
+### architektura
 
+Całość podzielona jest na dwie osobne maszyny:
+
+1. Nasza maszyna centralna - tutaj uruchomiony jest importer, strony demonstracyjne, oraz MySQL w trybie master.
+
+2. Maszyna klienta - tutaj uruchomione są strony klienta, oraz MySQL w trybie slave.
+
+Pomiędzy maszynami uruchomiona jest replikacja bazy danych, dzięki czemu z maszyny klienta nie wychodzi żaden ruch do stron źródłowych. Klient za pomocą replikacji dostaje gotowy do użytku strumień świeżych artykułów.
 
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
 
-
-
-kolejny opis
+Klienci końcowi łączą się wyłącznie do maszyny 2. Maszyny 1 i 2 nie są w żaden sposób powiązane nazwami domen ani adresami IP.
