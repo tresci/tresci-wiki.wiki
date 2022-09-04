@@ -1,9 +1,9 @@
 Podstawą zakwalifikowania źródłowego artykułu do takiej lub innej kategorii jest występowanie w nim określonych fraz, sformułowań, nazw własnych i innych konstrukcji językowych. Na podstawie natężenia takich elementów w tekście określamy dziedzinę artykułu (np. [motoryzacja](https://moto.biz.pl/), [gry komputerowe](https://gracz.pc.pl/), przestępstwa [z użyciem noża](https://porzadek.org.pl/category/policja-noz) itd.) i jego wymowę (np. [rozstania celebrytów](https://gwiazdy.media.pl/category/kryzysy)).
 
 
-# Z jakich elementów składa się model
+# Z jakich elementów składa się model analityczny
 
-Ogólnie rzecz biorąc, model analityczny składa się z części twardej, obejmującej dane słownikowe, oraz miękkiej, czyli fraz i sformułowań typowych dla samego języka polskiego.
+Ogólnie rzecz biorąc, nasze modele analityczne składają się z części twardej, obejmującej dane słownikowe, oraz miękkiej, czyli fraz i sformułowań typowych dla samego języka polskiego.
 
 ### dane słownikowe
 
@@ -43,8 +43,10 @@ Dla wielu branż w wersji formalnej i potocznej. Przykładowe słowniki:
 
 ### słownictwo i frazy stosowane w artykułach z różnych dziedzin
 
-- frazy ogólne, wskazujący na czynności opisywane w artykule
-- frazy wskazujące na przekaz emocjonalny
+O ile dane słownikowe pozwalają wychwycić z tekstu, jakich osób, firm, narzędzi itp. on dotyczy, o tyle bardziej ogólne sformułowania (np. "pod wpływem") pozwalają "skleić" pojedyncze zidentyfikowane obiekty w większą całość o zrozumieć sens artykułu. Składają się na nie:
+
+- frazy ogólne, wskazujące na czynności opisywane w artykule
+- frazy wskazujące na przekaz emocjonalny (np. "makabryczny [wypadek]", "tuż za [podium]")
 
 Przykładowo, zupełnie innego języka używa się w artykułach:
 
