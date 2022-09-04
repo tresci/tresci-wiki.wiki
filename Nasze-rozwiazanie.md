@@ -64,6 +64,22 @@ Tak uruchomiony serwis, jak każdy inny, wymaga zbudowania wiarygodności, zanim
 
 ## Architektura techniczna
 
+### warstwa aplikacji
+
+Nasz system oparty jest na przebudowanej, komercyjnej aplikacji [InBefore](https://codecanyon.net/item/inbefore-news-aggregator-search-engine-youtube-downloader/24809255). Zmian w stosunku do oryginału jest bardzo dużo, ale:
+
+- utrzymujemy pełną kompatybilność na poziomie schematu bazy danych
+- utrzymujemy identyczną strukturę ścieżek do plików (obrazków, JS, CSS, elementów szablonu i tłumaczeń)
+- zmiany w kodzie szablonów są na tyle niewielkie i punktowe (w większości po prostu podmiana funkcji `feat_img_url` na bardziej rozbudowany odpowiednik), że jeśli chcesz zacząć eksperymenty z układem strony, możesz zacząć od wersji oryginalnej InBefore, a potem na swój kod nanieść nasze zmiany
+
+Co zmieniliśmy w InBefore:
+
+### warstwa systemowa
+
+
+
+
+
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
 
 
