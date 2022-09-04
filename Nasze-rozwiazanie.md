@@ -13,6 +13,14 @@ Zobacz [artykuł demonstracyjny](https://smerfy.eu/gargamel-uwaza-ze-nie-stac-na
 
 ## Jak to działa?
 
+Sercem naszego systemu jest analizator treści w języku polskim, potrafiący do pewnego stopnia "zrozumieć", czego dotyczy tekst:
+
+- jakiej [dziedziny życia](Lista-dziedzin) (np. polityka, sport, zdrowie, bezpieczeństwo IT, Islam, gry komputerowe itd.)
+- jakiego kierunku (np. w przypadku wojny, sympatii w kierunku Rosji czy Ukrainy)
+- kogo lub czego konkretnie (np. konkretnych polityków, konkretnych technologii wojskowych, konkretnego filmu o Jamesie Bondzie itd.)
+
+Pobierane z różnych stron treści są więc kategoryzowane w taki sposób, aby można było na późniejszym etapie wykorzystać **dokładnie te teksty, które już na wstępie zawierają określony punkt widzenia**.
+
 
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
 
