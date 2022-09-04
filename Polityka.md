@@ -28,25 +28,19 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali pomocy Twojego informatyka, gdyż ze względów prawnych, zasoby takie jak:
 
-- domena
-- adres IP
-- konto cloudowe (Hetzner Cloud, Amazon Web Services, Microsoft Azure lub inne)
-- maszyna wirtualna z systemem Ubuntu (zobacz [wymagania](Nasze-rozwiazanie#wymagania-systemowe))
+   - domena
+   - adres IP
+   - konto cloudowe (Hetzner Cloud, Amazon Web Services, Microsoft Azure lub inne)
+   - maszyna wirtualna z systemem Ubuntu (zobacz [wymagania](Nasze-rozwiazanie#wymagania-systemowe))
 
 będą musiały być zarejestrowane na Ciebie - my tylko dostajemy do nich dostęp:
 
-- na stałe do maszyny (ssh)
-- na chwilę do konfiguracji DNS i ew. zewnętrznego firewalla (albo przekazujemy Ci szczegółowe instrukcje, co i jak skonfigurować)
+   - na stałe do maszyny (ssh)
+   - na chwilę do konfiguracji DNS i ew. zewnętrznego firewalla (albo przekazujemy Ci szczegółowe instrukcje, co i jak skonfigurować)
 
-4. Weryfikujemy, czy w praktyce wyświetlane treści są zgodne z Twoimi oczekiwaniami. Z reguły okazuje się, że w praktyce trzeba wprowadzić mniejsze lub większe korekty.
+4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](Dedykowana-spolka), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym.
 
-5. Jeśli masz odpowiedni budżet, rejestrujemy osobną spółkę z o.o., która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Nasi partnerzy mogą się zająć wszystkimi aspektami jej prowadzenia:
-
-- rejestracją
-- prowadzeniem bieżącej księgowości
-- podatkami, raportami i obsługą kontaktów z urzędami
-- obsługą korespondencji
-- obsługą numeru telefonicznego
+5. Weryfikujemy, czy w praktyce wyświetlane treści są zgodne z Twoimi oczekiwaniami. Z reguły okazuje się, że w praktyce trzeba wprowadzić mniejsze lub większe korekty.
 
 6. Strona jako taka jest gotowa - na tym etapie możemy rozpocząć działania SEO i SEM, a także zacząć linkowanie do konkretnych artykułów w social mediach i różnych innych miejscach, aby zacząć budować jej ruch i wiarygodność.
 
