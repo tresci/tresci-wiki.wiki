@@ -56,6 +56,11 @@ Dzięki temu, jeśli chcesz zacząć eksperymenty z układem strony jeszcze prze
 
 3. Możliwe jest również tworzenie nowych, własnych widgetów i osadzanie ich na prawym sidebarze.
 
+4. Detekcja urządzeń mobilnych za pomocą [Mobile Detect](https://github.com/serbanghita/Mobile-Detect/), możliwość delikatnego fine-tuningu strony pod dany typ urządzeń:
+
+   - strony typu "restricted" na przeglądarkach desktopowych mają pełniejsze i ładniejsze listy artykułów na stronie głównej (poniżej slidera)
+
+
 ### wyświetlane treści i jakość
 
 1. Poszczególne artykuły są pokazywane na podstawie szeregu kryteriów jakościowych i kierunkowych:
