@@ -5,3 +5,11 @@
 Nasza specjalność to budowanie serwisów informacyjnych. Na przykład takich:
 
 ![Polityka.co.pl](https://user-images.githubusercontent.com/11279221/188328244-f63f86a4-1536-403b-aeb5-380bb7052d65.png)
+
+Przewagą naszych serwisów jest możliwość bardzo precyzyjnego dopasowania ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do Twoich silnych stron jako polityka, oraz do światopoglądu, jaki chcesz pokazać swoim przyszłym wyborcom.
+
+Mogą to być teksty o dowolnie wybranym zabarwieniu:
+
+- światopoglądowym - od skrajnie lewicowych, przez centrum, po skrajnie populistyczno-prawicowe
+- gospodarczym - od totalnego "czy się stoi czy się leży", przez umiarkowanie lewicujące teksty na poziomie Krytyki Politycznej, przez różne źródła neutralne, aż po Konfederację
+- wojennym - opcja prorosyjska, proukraińska, proniemiecka, lub dowolna, dla której znajdziemy jakieś źródłowe teksty wysokiej jakości
