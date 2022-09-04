@@ -49,7 +49,7 @@ Tak uruchomiony serwis, jak każdy inny, wymaga zbudowania wiarygodności, zanim
 1. Dostarczamy Ci algorytmy i słowniki pozwalające na automatyczne:
 
 - przepisywanie treści, np. określonych [nazw własnych na inne](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim)
-- usuwanie wstawek reklamowych
+- usuwanie wstawek reklamowych i analitycznych
 - usuwanie linków do innych artykułów na źródłowej stronie (albo zastępowanie ich linkami do Twojego serwisu, jeśli linkowane artykuły też już zostały zindeksowane)
 - usuwanie całych bloków niepotrzebnej lub niepożądanej treści (np. związanych z oceną artykułu na źródłowej stronie)
 - inne przekształcenia wg potrzeb
