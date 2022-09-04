@@ -17,3 +17,7 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 
 - wskazanie osoby, która będzie umocowana jako prezes zarządu
 - opłacanie faktur
+
+#### możliwe lokalizacje dedykowanego podmiotu
+
+![Biuro29 - miasta](https://biuro29.pl/images/map-new.jpg)
