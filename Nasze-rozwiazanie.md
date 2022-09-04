@@ -48,16 +48,17 @@ Tak uruchomiony serwis, jak każdy inny, wymaga zbudowania wiarygodności, zanim
 
 1. Dostarczamy Ci algorytmy i słowniki pozwalające na automatyczne:
 
-- przepisywanie treści, np. określonych [nazw własnych na inne](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim)
-- usuwanie wstawek reklamowych i analitycznych
-- usuwanie linków do innych artykułów na źródłowej stronie (albo zastępowanie ich linkami do Twojego serwisu, jeśli linkowane artykuły też już zostały zindeksowane)
-- usuwanie całych bloków niepotrzebnej lub niepożądanej treści (np. związanych z oceną artykułu na źródłowej stronie)
-- inne przekształcenia wg potrzeb
+   - przepisywanie treści, np. określonych [nazw własnych na inne](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim)
+   - usuwanie wstawek reklamowych i analitycznych
+   - usuwanie linków do innych artykułów na źródłowej stronie (albo zastępowanie ich linkami do Twojego serwisu, jeśli linkowane artykuły też już zostały zindeksowane)
+   - usuwanie całych bloków niepotrzebnej lub niepożądanej treści (np. związanych z oceną artykułu na źródłowej stronie)
+   - wstawianie linków do zdefiniowanych fraz lub słów kluczowych
+   - inne przekształcenia wg potrzeb
 
 2. Mamy zbudowane mechanizmy integracyjne z różnymi usługami, w tym:
 
-- szybką notyfikację wyszukiwarek Google i Bing o świeżo zindeksowanych artykułach (znamy wiele przypadków, gdzie nasza wersja artykułu została zindeksowana szybciej od oryginału)
-- integrację z Twitterem (podsumowania artykułów mogą być w pełni automatycznie publikowane jako tweety, opcjonalnie z nałożeniem dodatkowych kryteriów filtrowania i z podziałem na wiele różnych kont na Twitterze)
+   - szybką notyfikację wyszukiwarek Google i Bing o świeżo zindeksowanych artykułach (znamy wiele przypadków, gdzie nasza wersja artykułu została zindeksowana szybciej od oryginału)
+   - integrację z Twitterem (podsumowania artykułów mogą być w pełni automatycznie publikowane jako tweety, opcjonalnie z nałożeniem dodatkowych kryteriów filtrowania i z podziałem na wiele różnych kont na Twitterze)
 
 3. Mamy kontrakty na usługi SEO i SEM w atrakcyjnych cenach - możemy uruchomić takie działania również dla Twojego serwisu.
 
@@ -78,22 +79,27 @@ Dzięki temu, jeśli chcesz zacząć eksperymenty z układem strony jeszcze prze
 
 1. Dodaliśmy nasz analizator treści (w oryginale artykuły po prostu dziedziczą kategorię po kategorii strony źródłowej).
 
-2. Przebudowaliśmy importer artykułów:
+2. Przebudowaliśmy importer artykułów, dzięki czemu jesteśmy w stanie sprawdzać kolejki co 5 minut i indeksować w razie potrzeby nawet 200 nowych artykułów na minutę:
 
-- użycie memcached, aby odciążyć bazę danych
-- podział jednej kolejki na 11 osobnych, każda dla artykułów innego typu (np. 3 polityka, 4 technologia, 5 celebryci, 6 sport itd.)
-- integracja z Google, Bingiem i Twitterem (powiadamianie o nowych artykułach), możliwość dopinania kolejnych klas integracyjnych
-- pełny monitoring wszystkich działań: drożności poszczególnych kolejek, drożności powiadomień itd. (z użyciem [Heartbeat](https://github.com/serverfarmer/heartbeat-server) i [Uptimerobot](https://uptimerobot.com/))
+   - podział jednej kolejki na 11 osobnych, każda dla artykułów innego typu (np. 3 polityka, 4 technologia, 5 celebryci, 6 sport itd.)
+   - osobna kolejka dla źródeł "problematycznych" (gdzie ktoś lub coś próbuje nas blokować lub robić throttling), oraz mechanizmy do łatwej identyfikacji takich problematycznych źródeł
+   - użycie memcached i różne optymalizacje, aby odciążyć bazę danych
+   - integracja z Google, Bingiem i Twitterem (powiadamianie o nowych artykułach), możliwość dopinania kolejnych klas integracyjnych
+   - pełny monitoring wszystkich działań: drożności poszczególnych kolejek, drożności powiadomień itd. (z użyciem [Heartbeat](https://github.com/serverfarmer/heartbeat-server) i [Uptimerobot](https://uptimerobot.com/))
 
-3. Dodaliśmy obsługę wielu różnych stron na różnych domenach:
+3. Mocno usprawniliśmy wyszukiwanie obrazków w treści importowanych feedów RSS. Dzięki temu ponad 3x więcej importowanych artykułów posiada obrazek.
 
-- każda strona ma własny plik konfiguracyjny, wg nazwy domeny
-- funkcja `get_option` najpierw czyta ustawienia z plików konfiguracyjnych, dopiero potem z bazy danych i innych mechanizmów InBefore
+4. Dodaliśmy obsługę wielu różnych stron na różnych domenach:
 
-4. Dodaliśmy obsługę cross-linkowania pomiędzy stronami i kategoriami:
+   - każda strona ma własny plik konfiguracyjny, wg nazwy domeny
+   - funkcja `get_option` najpierw czyta ustawienia z plików konfiguracyjnych, dopiero potem z bazy danych i innych mechanizmów InBefore
+   - każda strona obsługuje tylko "swoje" kategorie, a do pozostałych kategorii funkcja `post_url` automatycznie tworzy linki do innych stron
+   - każda strona ma swój logotyp, obrazek OpenGraph, favicon, oraz dedykowany plik ze stylami CSS
 
-- podstawą są klastry tematyczne kategorii (np. kategorie [Pozostały hardware](https://telefony.co.pl/), [Motoryzacja](https://moto.biz.pl/) i [Wyścigi](https://sport.media.pl/category/wyscigi) są w tym samym klastrze)
-- [artykuły](https://telefony.co.pl/targi-ifa-2022-w-berlinie-bez-zaskoczen-ale-sporo-udanych-rozwiazan-relacja-z-targow-berlinskich-wsz-129090.html) zawierają dwie osobne sekcje linków: Powiązane (inne artykuły z tej samej kategorii) i Polecane (artykuły z innych stron w ramach klastra tematycznego)
+5. Dodaliśmy obsługę cross-linkowania pomiędzy stronami i kategoriami:
+
+   - podstawą są klastry tematyczne kategorii (np. kategorie [Pozostały hardware](https://telefony.co.pl/), [Motoryzacja](https://moto.biz.pl/) i [Wyścigi](https://sport.media.pl/category/wyscigi) są w tym samym klastrze)
+   - [artykuły](https://telefony.co.pl/targi-ifa-2022-w-berlinie-bez-zaskoczen-ale-sporo-udanych-rozwiazan-relacja-z-targow-berlinskich-wsz-129090.html) zawierają dwie osobne sekcje linków: Powiązane (inne artykuły z tej samej kategorii) i Polecane (artykuły z innych stron w ramach klastra tematycznego)
 
 
 ### warstwa systemowa
