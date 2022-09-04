@@ -1,8 +1,8 @@
 **Zacznijmy od podsumowania naszej usługi w kilku prostych punktach:**
 
 1. Indeksujemy artykuły z setek stron z Internetu. Skupiamy się tylko na języku polskim.
-2. Dokładnie analizujemy te artykuły i opisujemy je różnymi parametrami (np. treści polityczne, zabarwienie skrajnie prawicowe).
-3. Tworzymy dla naszych klientów dedykowane serwisy informacyjne o pożądanym profilu treści. Naszą wartością dodaną jest możliwość bardzo precyzyjnego dostrojenia profilu artykułów do potrzeb klienta, np. tylko artykuły ze zdjęciem dobrej jakości i długą, merytoryczną treścią, przedstawiające określone poglądy polityczne.
+2. Dokładnie analizujemy te artykuły i opisujemy je różnymi parametrami (np. treści polityczne, orientacja skrajnie prawicowa).
+3. **Tworzymy dla naszych klientów dedykowane serwisy informacyjne o pożądanym profilu treści. Naszą wartością dodaną jest możliwość bardzo precyzyjnego dostrojenia profilu artykułów do potrzeb klienta**, np. tylko artykuły ze zdjęciem dobrej jakości i długą, merytoryczną treścią, przedstawiające określone poglądy polityczne.
 4. Dostarczamy też klientom narzędzia do automatycznej transformacji oryginalnych artykułów tak, aby treści w ich serwisach informacyjnych były zawsze unikalne.
 
 Zobacz [artykuł demonstracyjny](https://smerfy.eu/gargamel-uwaza-ze-nie-stac-nas-na-nowy-rodzaj-emerytur-w-niemczech-pobieraja-je-od-10-lat-129181.html). Ze względów prawnych, na naszych stronach demonstracyjnych:
