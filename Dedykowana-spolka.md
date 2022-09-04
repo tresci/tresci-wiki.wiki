@@ -7,6 +7,7 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 - prowadzenie bieżącej księgowości
 - płacenie podatków i innych opłat
 - wszelkiego rodzaju raporty i sprawozdania z działalności
+- obsługa kontroli i kontaktów z urzędami
 - dedykowany adres na potrzeby rejestracji w sądzie i urzędach (włącznie z możliwością wynajmu pod tym adresem salki konferencyjnej na godziny, jeśli ktoś będzie chciał się spotkać właśnie tam)
 - obsługę korespondencji przychodzącej
 - dedykowany stacjonarny numer telefonu (przekierowanie rozmów na telefon komórkowy, lub odbieranie przez pracownika wg przekazanego schematu rozmowy)
