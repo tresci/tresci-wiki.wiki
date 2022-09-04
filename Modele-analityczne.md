@@ -46,7 +46,7 @@ Dla wielu branż w wersji formalnej i potocznej. Przykładowe słowniki:
 O ile dane słownikowe pozwalają wychwycić z tekstu, jakich osób, firm, narzędzi itp. on dotyczy, o tyle bardziej ogólne sformułowania (np. "pod wpływem") pozwalają "skleić" pojedyncze zidentyfikowane obiekty w większą całość o zrozumieć sens artykułu. Składają się na nie:
 
 - frazy ogólne, wskazujące na czynności opisywane w artykule
-- frazy wskazujące na przekaz emocjonalny (np. "makabryczny [wypadek]", "tuż za [podium]")
+- frazy wskazujące na przekaz emocjonalny (np. makabryczny [wypadek], tuż za [podium])
 
 Przykładowo, zupełnie innego języka używa się w artykułach:
 
