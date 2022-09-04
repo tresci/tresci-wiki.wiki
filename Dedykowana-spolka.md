@@ -2,7 +2,7 @@ Elementem bardzo silnie podnoszącym wiarygodność każdej strony internetowej 
 
 Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci kompletną obsługę takiego podmiotu:
 
-- dogadanie szczegółów tak, aby nowy podmiot był optymalny kosztowo, a przy tym mógł obsługiwać też inne Twoje przedsięwzięcia
+- dogadanie szczegółów formalnych tak, aby nowy podmiot był optymalny kosztowo, a przy tym (jeśli jest taka potrzeba) mógł obsługiwać też inne Twoje przedsięwzięcia
 - rejestrację nowej spółki z o.o.
 - prowadzenie bieżącej księgowości
 - płacenie podatków i innych opłat
@@ -13,7 +13,7 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 - dedykowany stacjonarny numer telefonu (przekierowanie rozmów na telefon komórkowy, lub odbieranie przez pracownika wg przekazanego schematu rozmowy)
 - dedykowany numer faksu (przekierowanie na email)
 
- Twoją rolą jest jedynie:
+Twoją rolą jest jedynie:
 
 - wskazanie osoby, która będzie umocowana jako prezes zarządu
 - opłacanie faktur
