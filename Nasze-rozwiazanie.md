@@ -25,7 +25,7 @@ Pobierane z różnych stron treści są więc kategoryzowane w taki sposób, aby
 
 ### 2. docelowa usługa
 
-Na Twojej domenie, na unikalnym adresie IP, wystawiamy do Internetu serwis newsowy z odpowiednio wyselekcjonowanymi treściami. Zobacz kilka stron demonstracyjnych:
+Na Twojej domenie, na unikalnym adresie IP, wystawiamy do Internetu serwis informacyjny z odpowiednio wyselekcjonowanymi treściami. Zobacz kilka stron demonstracyjnych:
 
 - o [wypadkach](https://wypadki.auto.pl/) (głównie samochodowych, ale nie tylko)
 - o [pożarach](https://niezlyogien.pl/) i innych nieszczęściach
@@ -34,11 +34,11 @@ Na Twojej domenie, na unikalnym adresie IP, wystawiamy do Internetu serwis newso
 - o [wojnie](https://ukraina.co.pl/) Rosji z Ukrainą
 - o [bezpieczeństwie IT](https://spolecznosc.payload.pl/)
 
-Serwis może być zbudowany na bazie:
+Twój serwis informacyjny może być zbudowany na bazie:
 
 1. Naszego domyślnego szablonu, który umożliwia bardzo daleko idącą customizację wyglądu (przyjrzyj się różnicom pomiędzy poszczególnym stronom demonstracyjnym).
 
-2. Dowolnego innego szablonu html (dostosowanie go jest dodatkowo płatne).
+2. Dowolnego innego [szablonu html](https://themeforest.net/category/site-templates/entertainment) (dostosowanie go jest dodatkowo płatne).
 
 3. Zewnętrznego Wordpressa, Joomli lub dowolnego innego silnika, odpowiedzialnego za budowanie stałych elementów strony, do którego dołączymy kod pobierający odpowiednie dane i przygotowujący je do wyświetlenia w Twoim serwisie.
 
