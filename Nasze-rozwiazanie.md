@@ -106,15 +106,16 @@ Klienci końcowi, oraz crawlery wyszukiwarek, łączą się wyłącznie do maszy
 Dzięki bardzo niewielkiej liczbie zmian w raz zindeksowanych treściach, a dzięki temu, bardzo skutecznemu buforowaniu danych, wymagania odnośnie serwera są bardzo niskie. W tej chwili:
 
 - ponad 20 stron demonstracyjnych
-- importer
+- działający przez cały czas importer
+- 780 skonfigurowanych źródeł, 112 tysięcy zindeksowanych artykułów
 - różne integracje zewnętrzne
 - niniejsza strona
-- i jeszcze kilka narzędzi zewnętrznych
+- i jeszcze kilka narzędzi wewnętrznych
 
 bez problemu działają:
 
 - na 2 vCPU i 4 GB RAM
 - dokładnie na modelu CX21 w [Hetzner Cloud](https://www.hetzner.com/cloud?country=pl) (koszt € 6.58 brutto miesięcznie)
-- ze średnim loadem na poziomie 0.3
+- ze średnim loadem na poziomie 0.3, szczytowym poniżej 0.5 i utylizacją RAM nie przekraczającą 1.2 GB
 
-Po przełączeniu liczników odwiedzin z trybu online na zliczanie ich z logów Nginx, 1 instancja CX41 (4 vCPU, 16 GB RAM, € 21.41 brutto miesięcznie) powinna być w stanie obsłużyć ruch z całej Polski.
+Po przełączeniu liczników odwiedzin artykułów z trybu online na zliczanie ich z logów Nginx, oraz włączeniu jeszcze frontowego proxy na Nginx, 1 instancja CX41 (4 vCPU, 16 GB RAM, € 21.41 brutto miesięcznie) powinna być w stanie obsłużyć ruch ogólnopolski.
