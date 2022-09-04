@@ -13,6 +13,8 @@ Zobacz [artykuł demonstracyjny](https://smerfy.eu/gargamel-uwaza-ze-nie-stac-na
 
 ## Jak to działa?
 
+### gromadzenie danych
+
 Sercem naszego systemu jest analizator treści w języku polskim, potrafiący do pewnego stopnia "zrozumieć", czego dotyczy tekst:
 
 - jakiej [dziedziny życia](Lista-dziedzin) (np. polityka, sport, zdrowie, bezpieczeństwo IT, Islam, gry komputerowe itd.)
@@ -21,6 +23,16 @@ Sercem naszego systemu jest analizator treści w języku polskim, potrafiący do
 
 Pobierane z różnych stron treści są więc kategoryzowane w taki sposób, aby można było na późniejszym etapie wykorzystać **dokładnie te teksty, które już na wstępie zawierają określony punkt widzenia**.
 
+### docelowa usługa
+
+Na Twojej domenie, na unikalnym adresie IP, wystawiamy do Internetu serwis newsowy z odpowiednio wyselekcjonowanymi treściami. Zobacz kilka stron demonstracyjnych:
+
+- strona o [wypadkach](https://wypadki.auto.pl/) (głównie samochodowych, ale nie tylko)
+- strona o [pożarach](https://niezlyogien.pl/) i innych nieszczęściach
+- strony o polityce: [standardowo](https://polityka.co.pl/) i [językiem Smerfów](https://smerfy.eu/)
+- strona o [spektrum autyzmu](https://autyzmforum.pl/), Zespole Aspergera, depresji i psychologicznych zaburzeniach odżywiania
+
+## Architektura techniczna
 
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
 
