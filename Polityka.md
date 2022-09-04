@@ -40,7 +40,15 @@ będą musiały być zarejestrowane na Ciebie - my tylko dostajemy do nich dost�
 
 4. Weryfikujemy, czy w praktyce wyświetlane treści są zgodne z Twoimi oczekiwaniami. Z reguły okazuje się, że w praktyce trzeba wprowadzić mniejsze lub większe korekty.
 
-5. Strona jako taka jest gotowa - na tym etapie możemy rozpocząć działania SEO i SEM, a także zacząć linkowanie do konkretnych artykułów w social mediach i różnych innych miejscach, aby zacząć budować jej ruch i wiarygodność.
+5. Jeśli masz odpowiedni budżet, rejestrujemy osobną spółkę z o.o., która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Nasi partnerzy mogą się zająć wszystkimi aspektami jej prowadzenia:
+
+- rejestracją
+- prowadzeniem bieżącej księgowości
+- podatkami, raportami i obsługą kontaktów z urzędami
+- obsługą korespondencji
+- obsługą numeru telefonicznego
+
+6. Strona jako taka jest gotowa - na tym etapie możemy rozpocząć działania SEO i SEM, a także zacząć linkowanie do konkretnych artykułów w social mediach i różnych innych miejscach, aby zacząć budować jej ruch i wiarygodność.
 
 
 ## Ile czasu potrzeba, aby wypromować wiarygodne źródło informacji?
