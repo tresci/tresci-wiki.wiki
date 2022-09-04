@@ -1,6 +1,11 @@
-.
+**Zacznijmy od podsumowania naszej usługi w kilku prostych punktach:**
 
-tutaj opis
+1. Indeksujemy artykuły z setek stron z Internetu. Skupiamy się tylko na języku polskim.
+2. Dokładnie analizujemy te artykuły i opisujemy je różnymi parametrami (np. treści polityczne, zabarwienie skrajnie prawicowe).
+3. Tworzymy dla naszych klientów dedykowane serwisy informacyjne o pożądanym profilu treści.
+4. Dostarczamy też klientom narzędzia do automatycznej transformacji oryginalnych artykułów tak, aby treści w ich serwisach informacyjnych były zawsze unikalne (zobacz [artykuł demonstracyjny](https://smerfy.eu/gargamel-uwaza-ze-nie-stac-nas-na-nowy-rodzaj-emerytur-w-niemczech-pobieraja-je-od-10-lat-129181.html)).
+
+## Jak to działa?
 
 
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
