@@ -87,15 +87,15 @@ Całość działa na standardowym Ubuntu 22.04 LTS (albo starszej wersji, minima
 - MySQL - jako baza danych (może być dowolna inna wersja: MariaDB, Percona)
 - memcached
 
-### architektura
+### architektura sieciowa
 
-Całość podzielona jest na dwie osobne maszyny:
+Cała instalacja podzielona jest na dwie osobne maszyny:
 
-1. Nasza maszyna centralna - tutaj uruchomiony jest importer, strony demonstracyjne, oraz MySQL w trybie master.
+1. Nasza maszyna centralna (wspólna dla wszystkich klientów) - tutaj uruchomiony jest importer, strony demonstracyjne, oraz MySQL w trybie master.
 
 2. Maszyna klienta - tutaj uruchomione są strony klienta, oraz MySQL w trybie slave.
 
-Pomiędzy maszynami uruchomiona jest replikacja bazy danych, dzięki czemu z maszyny klienta nie wychodzi żaden ruch do stron źródłowych. Klient za pomocą replikacji dostaje gotowy do użytku strumień świeżych artykułów.
+Pomiędzy maszynami uruchomiona jest replikacja zawartości bazy danych, dzięki czemu z maszyny klienta nie wychodzi żaden ruch do stron źródłowych. Klient za pomocą replikacji dostaje gotowy do użytku strumień świeżych artykułów.
 
 ![Architektura tresci.net](https://spolecznosc.payload.pl/site/uploads/2022/Sep/04/tresci-architektura.drawio.png "Architektura tresci.net")
 
