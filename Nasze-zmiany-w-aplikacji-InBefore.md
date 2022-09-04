@@ -61,7 +61,7 @@ Dzięki temu, jeśli chcesz zacząć eksperymenty z układem strony jeszcze prze
    - strony typu "restricted" na przeglądarkach desktopowych mają pełniejsze i ładniejsze listy artykułów na stronie głównej (poniżej slidera)
 
 
-### wyświetlane treści i jakość
+### jakość wyświetlanych treści
 
 1. Poszczególne artykuły są pokazywane na podstawie szeregu kryteriów jakościowych i kierunkowych:
 
