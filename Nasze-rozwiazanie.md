@@ -13,7 +13,7 @@ Zobacz [artykuł demonstracyjny](https://smerfy.eu/gargamel-uwaza-ze-nie-stac-na
 
 ## Jak to działa?
 
-### gromadzenie danych
+### 1. gromadzenie danych
 
 Sercem naszego systemu jest analizator treści w języku polskim, potrafiący do pewnego stopnia "zrozumieć", czego dotyczy tekst:
 
@@ -23,7 +23,7 @@ Sercem naszego systemu jest analizator treści w języku polskim, potrafiący do
 
 Pobierane z różnych stron treści są więc kategoryzowane w taki sposób, aby można było na późniejszym etapie wykorzystać **dokładnie te teksty, które już na wstępie zawierają określony punkt widzenia**.
 
-### docelowa usługa
+### 2. docelowa usługa
 
 Na Twojej domenie, na unikalnym adresie IP, wystawiamy do Internetu serwis newsowy z odpowiednio wyselekcjonowanymi treściami. Zobacz kilka stron demonstracyjnych:
 
@@ -42,7 +42,7 @@ Serwis może być zbudowany na bazie:
 
 3. Zewnętrznego Wordpressa, Joomli lub dowolnego innego silnika, odpowiedzialnego za budowanie stałych elementów strony, do którego dołączymy kod pobierający odpowiednie dane i przygotowujący je do wyświetlenia w Twoim serwisie.
 
-### budowanie wiarygodności
+### 3. budowanie wiarygodności
 
 Tak uruchomiony serwis, jak każdy inny, wymaga zbudowania wiarygodności, zanim będzie w stanie odgrywać znaczącą rolę. Wspieramy to na kilka sposobów:
 
