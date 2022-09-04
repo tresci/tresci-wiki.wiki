@@ -70,9 +70,31 @@ Nasz system oparty jest na przebudowanej, komercyjnej aplikacji [InBefore](https
 
 - utrzymujemy pełną kompatybilność na poziomie schematu bazy danych
 - utrzymujemy identyczną strukturę ścieżek do plików (obrazków, JS, CSS, elementów szablonu i tłumaczeń)
-- zmiany w kodzie szablonów są na tyle niewielkie i punktowe (w większości po prostu podmiana funkcji `feat_img_url` na bardziej rozbudowany odpowiednik), że jeśli chcesz zacząć eksperymenty z układem strony, możesz zacząć od wersji oryginalnej InBefore, a potem na swój kod nanieść nasze zmiany
+- zmiany w kodzie szablonów są na tyle niewielkie i punktowe (w większości po prostu podmiana funkcji `feat_img_url` na bardziej rozbudowany odpowiednik)
 
-Co zmieniliśmy w InBefore:
+Dzięki temu, jeśli chcesz zacząć eksperymenty z układem strony jeszcze przed nawiązaniem współpracy z nami, możesz zacząć od wersji oryginalnej InBefore, a potem na swój kod nanieść nasze zmiany, które otrzymasz w postaci tzw. diffa.
+
+#### co zmieniliśmy w InBefore
+
+1. Dodaliśmy nasz analizator treści (w oryginale artykuły po prostu dziedziczą kategorię po kategorii strony źródłowej).
+
+2. Przebudowaliśmy importer artykułów:
+
+- użycie memcached, aby odciążyć bazę danych
+- podział jednej kolejki na 11 osobnych, każda dla artykułów innego typu (np. 3 polityka, 4 technologia, 5 celebryci, 6 sport itd.)
+- integracja z Google, Bingiem i Twitterem (powiadamianie o nowych artykułach), możliwość dopinania kolejnych klas integracyjnych
+- pełny monitoring wszystkich działań: drożności poszczególnych kolejek, drożności powiadomień itd. (z użyciem [Heartbeat](https://github.com/serverfarmer/heartbeat-server) i [Uptimerobot](https://uptimerobot.com/))
+
+3. Dodaliśmy obsługę wielu różnych stron na różnych domenach:
+
+- każda strona ma własny plik konfiguracyjny, wg nazwy domeny
+- funkcja `get_option` najpierw czyta ustawienia z plików konfiguracyjnych, dopiero potem z bazy danych i innych mechanizmów InBefore
+
+4. Dodaliśmy obsługę cross-linkowania pomiędzy stronami i kategoriami:
+
+- podstawą są klastry tematyczne kategorii (np. kategorie [Pozostały hardware](https://telefony.co.pl/), [Motoryzacja](https://moto.biz.pl/) i [Wyścigi](https://sport.media.pl/category/wyscigi) są w tym samym klastrze)
+- [artykuły](https://telefony.co.pl/targi-ifa-2022-w-berlinie-bez-zaskoczen-ale-sporo-udanych-rozwiazan-relacja-z-targow-berlinskich-wsz-129090.html) zawierają dwie osobne sekcje linków: Powiązane (inne artykuły z tej samej kategorii) i Polecane (artykuły z innych stron w ramach klastra tematycznego)
+
 
 ### warstwa systemowa
 
