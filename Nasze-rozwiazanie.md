@@ -42,12 +42,24 @@ Serwis może być zbudowany na bazie:
 
 3. Zewnętrznego Wordpressa, Joomli lub dowolnego innego silnika, odpowiedzialnego za budowanie stałych elementów strony, do którego dołączymy kod pobierający odpowiednie dane i przygotowujący je do wyświetlenia w Twoim serwisie.
 
-
-
 ### budowanie wiarygodności
 
+Tak uruchomiony serwis, jak każdy inny, wymaga zbudowania wiarygodności, zanim będzie w stanie odgrywać znaczącą rolę. Wspieramy to na kilka sposobów:
 
+1. Dostarczamy Ci algorytmy i słowniki pozwalające na automatyczne:
 
+- przepisywanie treści, np. określonych [nazw własnych na inne](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim)
+- usuwanie wstawek reklamowych
+- usuwanie linków do innych artykułów na źródłowej stronie (albo zastępowanie ich linkami do Twojego serwisu, jeśli linkowane artykuły też już zostały zindeksowane)
+- usuwanie całych bloków niepotrzebnej lub niepożądanej treści (np. związanych z oceną artykułu na źródłowej stronie)
+- inne przekształcenia wg potrzeb
+
+2. Mamy zbudowane mechanizmy integracyjne z różnymi usługami, w tym:
+
+- szybką notyfikację wyszukiwarek Google i Bing o świeżo zindeksowanych artykułach (znamy wiele przypadków, gdzie nasza wersja artykułu została zindeksowana szybciej od oryginału)
+- integrację z Twitterem (podsumowania artykułów mogą być w pełni automatycznie publikowane jako tweety, opcjonalnie z nałożeniem dodatkowych kryteriów filtrowania i z podziałem na wiele różnych kont na Twitterze)
+
+3. Mamy kontrakty na usługi SEO i SEM w atrakcyjnych cenach - możemy uruchomić takie działania również dla Twojego serwisu.
 
 
 ## Architektura techniczna
