@@ -52,7 +52,7 @@ Powinien to być plik PNG, najlepiej o rozdzielczości 800x600 (lub większej, i
 
 Przykładowy obrazek OpenGraph, jako inspiracja:
 
-<img src="https://wypadki.auto.pl/site/uploads/2022/Aug/01/wypadki-opengraph.png">
+<img src="https://wypadki.auto.pl/site/uploads/2022/Aug/01/wypadki-opengraph.png" width="60%">
 
 #### favicon
 
