@@ -31,11 +31,11 @@
 
 #### kolorystyka czerwona, pełna wersja strony
 
-![obraz](https://user-images.githubusercontent.com/11279221/188470933-54d0be3d-c0cf-4235-9911-286dc210564a.png)
+![obraz](https://user-images.githubusercontent.com/11279221/188475528-64ccd877-2206-4403-9442-f48b9c343333.png)
 
 #### kolorystyka zielona, pełna wersja strony
 
-![obraz](https://user-images.githubusercontent.com/11279221/188470676-32988463-aa3f-4a5a-a516-9093e4741879.png)
+![obraz](https://user-images.githubusercontent.com/11279221/188475293-d17b7d9f-914c-4313-b386-a0ec85959427.png)
 
 #### kolorystyka niebieska, uproszczona wersja strony (tryb "restricted")
 
