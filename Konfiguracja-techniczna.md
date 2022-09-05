@@ -35,3 +35,5 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
 - 2 vCPU, 4 GB RAM (instancja typu CX21 w Hetzner Cloud na początek w zupełności wystarczy)
 - system Ubuntu 22.04 LTS
 - stały adres IP
+- rekord "A" w konfiguracji domeny z tym adresem IP
+- obsługa poczty dla domeny - do wyboru: przez klienta we własnym zakresie, albo przez nas jako element [obsługi dedykowanego podmiotu](Dedykowana-spolka)
