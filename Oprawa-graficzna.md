@@ -20,8 +20,6 @@ Przykłady naszych logotypów, jako inspiracja:
 
 <img src="https://wypadki.auto.pl/site/uploads/2022/Aug/01/wypadki-logo.png">
 
-<img src="https://smerfy.eu/site/uploads/2022/Aug/16/polskiesmerfy-logo.png">
-
 <img src="https://gwiazdy.media.pl/site/uploads/2022/Aug/01/gwiazdy-logo.png">
 
 <img src="https://ukraina.co.pl/site/uploads/2022/Aug/03/wojna-logo.png">
