@@ -47,6 +47,6 @@ Zależnie od tego, z jakich usług cloudowych korzystasz, konfiguracja zewnętrz
 
 Reguły do skonfigurowania:
 
-- porty TCP 80 i 443 otwarte na cały świat (`0.0.0.0`)
+- porty TCP 80 i 443 otwarte na cały świat (`0.0.0.0` lub "any")
 - port TCP 22 otwarty na sieć `62.21.0.0/17`
 - cała reszta odcięta
