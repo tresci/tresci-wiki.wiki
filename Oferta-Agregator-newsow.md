@@ -41,7 +41,7 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - podobn
    - pełny (patrz pierwsze 2 przykłady)
    - uproszczony (ukryta lista kategorii tematycznych, szerszy slider ze zdjęciami)
 
-2. Za dopłatą 150 zł netto możemy stworzyć dedykowaną wersję kolorystyczną, np. na wzór strony [spolecznosc.payload.pl](https://spolecznosc.payload.pl/)
+2. Za dopłatą 150 zł netto możemy stworzyć dedykowaną wersję kolorystyczną, np. na wzór strony [smerfy.eu](https://smerfy.eu/) (inne odcienie niebieskiego) albo [spolecznosc.payload.pl](https://spolecznosc.payload.pl/) (odwrócona, ciemna kolorystyka)
 
 #### kolorystyka czerwona, pełna wersja strony
 
