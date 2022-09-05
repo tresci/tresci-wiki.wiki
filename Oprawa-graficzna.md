@@ -12,6 +12,13 @@ Jeśli nadal nie wiesz, od czego zacząć, przyjrzyj się standardowej kolorysty
 
 <img src="https://user-images.githubusercontent.com/11279221/188470459-738b6d9f-5001-43af-af42-591ff4cc44db.png" alt="kolorystyka niebieska" width="30%">
 
+#### arkusz stylów CSS
+
+Jeśli chcesz trzymać się którejś z powyższych, standardowych wersji kolorystycznych (czerwona, niebieska, zielona), wystarczy że po prostu podasz nam swój wybór.
+
+Jeśli zdecydowałeś się na inny schemat kolorów, przygotujemy Ci dedykowany arkusz stylów CSS, a w przypadku ewentualnych późniejszych zmian w strukturze kodu CSS, będziemy Twój dedykowany arkusz utrzymywać - płacisz tylko raz, 150 zł netto.
+
+
 #### logotyp
 
 Kolorystyka logotypu powinna być zgodna z kolorem wiodącym dla strony. Powinien to być plik w formacie PNG o wysokości od 180 do 220 pikseli i szerokości równej 100-300% wysokości.
