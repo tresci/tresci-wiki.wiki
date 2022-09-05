@@ -16,7 +16,7 @@ Mogą to być teksty o dowolnie wybranym zabarwieniu:
 
 W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
-## Jak mogła by wyglądać nasza współpraca?
+## Jak wygląda współpraca z nami?
 
 1. Zaczynamy od **dogadania Twojej szczegółowej wizji na karierę polityczną**, oraz dopasowania do niej odpowiednich źródeł danych - takich, których światopogląd wyrażany w kolejnych artykułach będzie się pokrywać z przekazem, z jakim chcesz dopierać do wyborców.
 
