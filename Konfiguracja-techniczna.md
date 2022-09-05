@@ -11,20 +11,20 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
 
 1. Jeśli masz własnego informatyka, albo samodzielnie ogarniasz kwestie IT, będziemy potrzebowali, abyś:
 
-- zarejestrował domenę (np. w [AfterMarket.pl](https://www.aftermarket.pl/))
-- utworzył konto cloudowe ([Hetzner Cloud](https://www.hetzner.com/cloud), [Amazon Web Services](https://aws.amazon.com/ec2/pricing/on-demand/), Microsoft Azure, Google Cloud lub inne)
-- skonfigurował na nim płatności (głównie podpiął działającą kartę kredytową i przeszedł weryfikację)
-- utworzył na nim jedną maszynę wirtualną ze stałym adresem IP (wymagania niżej)
-- utworzył rekord "A" dla domeny z podanym adresem IP
-- przekazał nam dane dostępowe ssh do utworzonej maszyny
+   - zarejestrował domenę (np. w [AfterMarket.pl](https://www.aftermarket.pl/))
+   - utworzył konto cloudowe ([Hetzner Cloud](https://www.hetzner.com/cloud), [Amazon Web Services](https://aws.amazon.com/ec2/pricing/on-demand/), Microsoft Azure, Google Cloud lub inne)
+   - skonfigurował na nim płatności (głównie podpiął działającą kartę kredytową i przeszedł weryfikację)
+   - utworzył na nim jedną maszynę wirtualną ze stałym adresem IP (wymagania niżej)
+   - utworzył rekord "A" dla domeny z podanym adresem IP
+   - przekazał nam dane dostępowe ssh do utworzonej maszyny
 
 2. Większością konfiguracji możemy się zająć za Ciebie. Wówczas potrzebujemy następujących dostępów:
 
-- tymczasowo - do konta w firmie, w której chcesz zarejestrować domenę
-- tymczasowo - do konta w usłudze cloudowej
-- na stałe - dostęp ssh do maszyny wirtualnej
+   - tymczasowo - do konta w firmie, w której chcesz zarejestrować domenę
+   - tymczasowo - do konta w usłudze cloudowej
+   - na stałe - dostęp ssh do maszyny wirtualnej
 
-3. Poszczególne konta również możemy dla Ciebie utworzyć. Wówczas na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia weryfikacji. Po zakończeniu konfiguracji przekażemy Ci na stałe dostęp.
+3. Poszczególne konta również możemy dla Ciebie utworzyć od zera. Wówczas na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia weryfikacji. Po zakończeniu konfiguracji przekażemy Ci na stałe dostęp.
 
 #### wymagania techniczne
 
