@@ -1,0 +1,34 @@
+Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną na 2 sposoby:
+
+1. Jako w pełni legalny agregator newsów (podobnie jak np. [Wykop](https://www.wykop.pl/)) - wówczas wyświetlane są tylko fragmenty oryginalnych artykułów udostępniane przez mechanizm RSS, a pod każdym artykułem znajduje się link do wersji oryginalnej.
+
+2. Jako samodzielną stronę, z własnymi treściami - nadal są to artykuły pobrane wcześniej z innych stron (i odpowiednio przepisane, aby nie mogły być wprost rozpoznane jako duplikaty), więc:
+
+   - [ktoś](Dedykowana-spolka) musi się podpisać pod taką stroną
+   - ktoś musi być właścicielem zasobów takich jak domena, adres IP, konto cloudowe, maszyna wirtualna i ew. innych
+
+#### modele współpracy
+
+1. Jeśli masz własnego informatyka, albo samodzielnie ogarniasz kwestie IT, będziemy potrzebowali, abyś:
+
+- zarejestrował domenę (np. w [AfterMarket.pl](https://www.aftermarket.pl/))
+- utworzył konto cloudowe ([Hetzner Cloud](https://www.hetzner.com/cloud), [Amazon Web Services](https://aws.amazon.com/ec2/pricing/on-demand/), Microsoft Azure, Google Cloud lub inne)
+- skonfigurował na nim płatności (głównie podpiął działającą kartę kredytową i przeszedł weryfikację)
+- utworzył na nim jedną maszynę wirtualną ze stałym adresem IP (wymagania niżej)
+- utworzył rekord "A" dla domeny z podanym adresem IP
+- przekazał nam dane dostępowe ssh do utworzonej maszyny
+
+2. Większością konfiguracji możemy się zająć za Ciebie. Wówczas potrzebujemy następujących dostępów:
+
+- tymczasowo - do konta w firmie, w której chcesz zarejestrować domenę
+- tymczasowo - do konta w usłudze cloudowej
+- na stałe - dostęp ssh do maszyny wirtualnej
+
+3. Poszczególne konta również możemy dla Ciebie utworzyć. Wówczas na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia weryfikacji. Po zakończeniu konfiguracji przekażemy Ci na stałe dostęp.
+
+#### wymagania techniczne
+
+- 1 maszyna wirtualna
+- 2 vCPU, 4 GB RAM (instancja typu CX21 w Hetzner Cloud na początek w zupełności wystarczy)
+- system Ubuntu 22.04 LTS
+- stały adres IP
