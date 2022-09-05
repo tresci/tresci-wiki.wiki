@@ -24,7 +24,10 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
    - tymczasowo - do konta w usłudze cloudowej
    - na stałe - dostęp ssh do maszyny wirtualnej
 
-3. Poszczególne konta również możemy dla Ciebie utworzyć od zera. Wówczas na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia weryfikacji. Po zakończeniu konfiguracji przekażemy Ci na stałe dostęp.
+3. Poszczególne konta również możemy dla Ciebie utworzyć od zera. Wówczas:
+
+   - na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia weryfikacji
+   - po zakończeniu konfiguracji przekażemy Ci na stałe dostęp
 
 #### wymagania techniczne
 
