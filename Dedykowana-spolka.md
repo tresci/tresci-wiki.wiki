@@ -17,7 +17,7 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 Twoją rolą jest jedynie:
 
 - opłacanie faktur
-- wskazanie osoby, która będzie umocowana jako prezes zarządu (wymagana będzie dostępność takiej osoby w 2 wskazane dni, przedstawienie dokumentu tożsamości i podpisanie kompletu dokumentów)
+- wskazanie osoby, która będzie umocowana jako prezes zarządu (wymagane będzie 2-krotne osobiste stawienie się w Poznaniu we wcześniej umówione dni, przedstawienie dokumentu tożsamości i podpisanie kompletu dokumentów)
 
 #### możliwe lokalizacje dedykowanego podmiotu
 
