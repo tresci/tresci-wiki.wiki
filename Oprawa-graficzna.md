@@ -16,6 +16,13 @@ Jeśli nadal nie wiesz, od czego zacząć, przyjrzyj się standardowej kolorysty
 
 Kolorystyka logotypu powinna być zgodna z kolorem wiodącym dla strony. Powinien to być plik w formacie PNG o wysokości od 180 do 220 pikseli i szerokości równej 100-300% wysokości.
 
+Jak samodzielnie przygotować logotyp?
+
+- zajrzyj na stronę [fonts.adobe.com](https://fonts.adobe.com/) i znajdź odpowiednią czcionkę
+- przełącz widok z Grid na List, wpisz w polu Sample Text odpowiednią nazwę
+- przy użyciu narzędzi deweloperskich przeglądarki ustaw dla wybranej próbki odpowiedni kod koloru oraz wielkość (najczęściej od 180 do 220 jest wystarczające na logotyp)
+- skopiuj fragment ekranu z czcionką do programu graficznego i dołóż do napisu jakiś element graficzny
+
 Przykłady naszych logotypów, jako inspiracja:
 
 <img src="https://wypadki.auto.pl/site/uploads/2022/Aug/01/wypadki-logo.png">
@@ -23,3 +30,22 @@ Przykłady naszych logotypów, jako inspiracja:
 <img src="https://gwiazdy.media.pl/site/uploads/2022/Aug/01/gwiazdy-logo.png">
 
 <img src="https://ukraina.co.pl/site/uploads/2022/Aug/03/wojna-logo.png">
+
+#### OpenGraph
+
+OpenGraph to obrazek wyświetlany przez Facebooka i Twittera dla publikowanych linków. Nasza aplikacja działa następująco:
+
+- dla artykułów ze zdjęciem, jak OpenGraph używane jest właśnie to zdjęcie
+- dla artykułów bez zdjęcia, oraz strony głównej, stron kategorii i innych, używany jest dedykowany obrazek OpenGraph
+
+Powinien to być plik PNG, najlepiej o rozdzielczości 800x600 (lub większej, istotne są proporcje 4x3). 15-20 pikseli z każdej strony powinno być zostawione jako potencjalnie niewidoczna ramka - może mieć kolor tła lub dowolny inny, ale nie powinno tam być niczego istotnego.
+
+Przykładowe obrazki OpenGraph, jako inspiracja:
+
+<img src="https://wypadki.auto.pl/site/uploads/2022/Aug/01/wypadki-opengraph.png">
+
+<img src="https://ukraina.co.pl/site/uploads/2022/Aug/03/wojna-opengraph.png">
+
+#### favicon
+
+https://realfavicongenerator.net
