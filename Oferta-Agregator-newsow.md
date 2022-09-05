@@ -7,7 +7,7 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - podobn
 - **200 zł netto miesięcznie**
 - 2000 zł netto rocznie
 - możliwość przejścia na wyższy pakiet w każdej chwili
-- oprawa graficzna, wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno
+- [oprawa graficzna](Oprawa-graficzna), wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno
 
 #### zalety
 
