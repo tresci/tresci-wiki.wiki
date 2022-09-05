@@ -5,7 +5,7 @@ Jeśli zależy Ci na czymś więcej i szukasz odpowiedniego szablonu html, zajrz
 
 #### od czego zacząć?
 
-Zacząć powinieneś od doboru właściwych kolorów dla strony. Nie chodzi przy tym o kwestie estetyczne, ale o wywoływanie kolorystyką odpowiednich uczuć u użytkowników końcowych. Przykładowo, **inne uczucia chciałbyś wspierać w przypadku strony dla miłośników kwiatów, a inne w przypadki strony sportowej o profilu dla kiboli.**
+Zacząć powinieneś od doboru właściwych kolorów dla strony. Nie chodzi przy tym o kwestie estetyczne, ale o wspieranie kolorystyką odpowiednich uczuć u użytkowników końcowych. Przykładowo, **inne uczucia chciałbyś wspierać w przypadku strony dla miłośników kwiatów, a inne w przypadki strony sportowej o profilu dla kiboli.**
 
 Jeśli nadal nie wiesz, od czego zacząć, przyjrzyj się standardowej kolorystyce naszych stron demonstracyjnych:
 
