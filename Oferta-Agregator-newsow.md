@@ -2,7 +2,7 @@
 
 #### cena
 
-- 200 zł netto miesięcznie
+- **200 zł netto miesięcznie**
 - 2000 zł netto rocznie
 - wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno
 
