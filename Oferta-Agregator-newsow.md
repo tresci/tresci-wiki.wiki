@@ -22,6 +22,8 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli 
 - brak możliwości tworzenia własnych artykułów
 - brak możliwości edycji istniejących artykułów
 - brak automatycznego przepisywania artykułów w oparciu o zdefiniowane reguły (np. z [takiego](https://polityka.co.pl/tusk-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html) na [taki](https://smerfy.eu/papa-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html))
+- brak wsparcia moderatorów (na wypadek nieprawidłowej klasyfikacji jakiegoś artykułu)
+
 
 #### kiedy warto wybrać ten wariant?
 
