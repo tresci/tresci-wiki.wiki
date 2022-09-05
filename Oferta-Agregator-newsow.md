@@ -15,8 +15,10 @@
    - tylko wspólny szablon (zobacz możliwości jego customizacji poniżej)
    - brak możliwości dodawania własnych artykułów
    - brak możliwości edycji istniejących artykułów
-   - wszelkie działania SEO/SEM płatne osobno
+
+2. Wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno.
 
 #### możliwości customizacji standardowego szablonu
 
-
+- standardowo szablon dostępny jest w 3 wersjach kolorystycznych: czerwonej, niebieskiej i zielonej
+- za dopłatą możemy stworzyć dedykowaną wersję kolorystyczną, np. na wzór strony [spolecznosc.payload.pl](https://spolecznosc.payload.pl/)
