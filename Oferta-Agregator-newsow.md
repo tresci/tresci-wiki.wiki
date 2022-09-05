@@ -18,16 +18,16 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli 
 
 - brak pełnych wersji artykułów, jedynie ich skróty (różnej długości, zależnie od tego, co dane źródło wystawia przez RSS) i linki do stron źródłowych (z uwagi na konieczność zgodności z prawem autorskim)
 - wspólny serwer i adres IP (musisz w konfiguracji swojej domeny stworzyć rekord "A" z wartością `49.12.98.215`)
-- wygląd strony: tylko standardowy szablon (zobacz możliwości jego customizacji poniżej)
+- wygląd strony: tylko standardowy szablon (zobacz możliwości jego customizacji poniżej) - brak możliwości integracji z własnymi szablonami html
 - brak możliwości tworzenia własnych artykułów
 - brak możliwości edycji istniejących artykułów
-
+- brak automatycznego przepisywania artykułów w oparciu o zdefiniowane reguły (np. z [takiego](https://polityka.co.pl/tusk-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html) na [taki](https://smerfy.eu/papa-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html))
 
 #### kiedy warto wybrać ten wariant?
 
-1. Planujesz intensywną promocję w perspektywie roku lub późniejszej, a przez ten czas chcesz minimalnym kosztem "wyhodować" własne media informacyjne, w których będziesz miał naturalne pole dla swoich treści światopoglądowych.
+1. Planujesz intensywną promocję w perspektywie roku lub późniejszej, a przez ten czas chcesz możliwie niewielkim kosztem "wyhodować" własne media informacyjne, w których będziesz miał naturalne pole dla swoich treści światopoglądowych.
 
-2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła pracować i zdobywać rozpoznawalność.
+2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła pracować i powoli zdobywać rozpoznawalność.
 
 
 #### możliwości customizacji naszego standardowego szablonu
