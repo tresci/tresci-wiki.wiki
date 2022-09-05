@@ -32,7 +32,7 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
 #### wymagania techniczne
 
 - 1 maszyna wirtualna
-- minimalna wielkość: 2 vCPU, 4 GB RAM (instancja typu CX21 w Hetzner Cloud, albo `t4g.medium` w Amazon Web Services)
+- minimalna wielkość: 2 vCPU, 4 GB RAM (instancja typu `CX21` w Hetzner Cloud, albo `t4g.medium` w Amazon Web Services)
 - system Ubuntu 22.04 LTS
 - stały adres IP
 
