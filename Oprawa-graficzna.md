@@ -40,12 +40,10 @@ OpenGraph to obrazek wyświetlany przez Facebooka i Twittera dla publikowanych l
 
 Powinien to być plik PNG, najlepiej o rozdzielczości 800x600 (lub większej, istotne są proporcje 4x3). 15-20 pikseli z każdej strony powinno być zostawione jako potencjalnie niewidoczna ramka - może mieć kolor tła lub dowolny inny, ale nie powinno tam być niczego istotnego.
 
-Przykładowe obrazki OpenGraph, jako inspiracja:
+Przykładowy obrazek OpenGraph, jako inspiracja:
 
 <img src="https://wypadki.auto.pl/site/uploads/2022/Aug/01/wypadki-opengraph.png">
 
-<img src="https://ukraina.co.pl/site/uploads/2022/Aug/03/wojna-opengraph.png">
-
 #### favicon
 
-https://realfavicongenerator.net
+Favicon to mała ikonka wyświetlana przez przeglądarkę np. na zakładce, tuż obok nazwy strony. Dobrej jakości favicon na podstawie logotypu wygenerujesz za darmo w serwisie [realfavicongenerator.net](https://realfavicongenerator.net/).
