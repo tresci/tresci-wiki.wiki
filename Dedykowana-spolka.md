@@ -5,7 +5,7 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 - dogadanie szczegółów formalnych tak, aby nowy podmiot był optymalny kosztowo, a przy tym (jeśli jest taka potrzeba) mógł obsługiwać też inne Twoje przedsięwzięcia
 - rejestrację nowej spółki z o.o.
 - prowadzenie bieżącej księgowości
-- płacenie podatków i innych opłat
+- terminowe opłacanie podatków i innych opłat
 - wszelkiego rodzaju raporty i sprawozdania z działalności
 - obsługa kontroli i kontaktów z urzędami
 - dedykowany adres na potrzeby rejestracji w sądzie i urzędach
