@@ -26,7 +26,7 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
 
 3. Poszczególne konta również możemy dla Ciebie utworzyć od zera. Wówczas:
 
-   - na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia weryfikacji
+   - na pewnym etapie przekażemy Ci dostęp do nowo utworzonych kont celem skonfigurowania metod płatności i przejścia [weryfikacji](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/)
    - po zakończeniu konfiguracji przekażemy Ci na stałe dostęp
 
 #### wymagania techniczne
