@@ -4,19 +4,24 @@
 
 - 200 zł netto miesięcznie
 - 2000 zł netto rocznie
+- wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno
+
+#### kiedy warto wybrać ten wariant?
+
+1. Planujesz intensywną promocję w perspektywie 2 lat lub późniejszej, a przez ten czas chcesz "wyhodować" własne serwisy informacyjne minimalnym kosztem.
+
+2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła zdobywać rozpoznawalność.
 
 #### szczegóły usługi
 
-1. Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli:
+Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli:
 
-   - brak pełnych wersji artykułów, są jedynie skróty (różnej długości, zależnie od tego, co dane źródło wystawia przez RSS) i linki do stron źródłowych
+   - brak pełnych wersji artykułów, jedynie ich skróty (różnej długości, zależnie od tego, co dane źródło wystawia przez RSS) i linki do stron źródłowych
    - wspólny serwer
    - wspólny adres IP (musisz w konfiguracji swojej domeny stworzyć rekord "A" z wartością `49.12.98.215`)
    - tylko wspólny szablon (zobacz możliwości jego customizacji poniżej)
    - brak możliwości dodawania własnych artykułów
    - brak możliwości edycji istniejących artykułów
-
-2. Wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno.
 
 #### możliwości customizacji standardowego szablonu
 
