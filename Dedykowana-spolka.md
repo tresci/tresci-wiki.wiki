@@ -8,15 +8,16 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 - płacenie podatków i innych opłat
 - wszelkiego rodzaju raporty i sprawozdania z działalności
 - obsługa kontroli i kontaktów z urzędami
-- dedykowany adres na potrzeby rejestracji w sądzie i urzędach (włącznie z możliwością wynajmu pod tym adresem salki konferencyjnej na godziny, jeśli ktoś będzie chciał się spotkać właśnie tam)
-- obsługę korespondencji przychodzącej
+- dedykowany adres na potrzeby rejestracji w sądzie i urzędach
+- odbieranie i skanowanie korespondencji przychodzącej na ten adres
+- możliwość wynajmu pod tym adresem salki konferencyjnej na godziny, jeśli ktoś będzie chciał się spotkać właśnie tam
 - dedykowany stacjonarny numer telefonu (przekierowanie rozmów na telefon komórkowy, lub odbieranie przez pracownika wg przekazanego schematu rozmowy)
 - dedykowany numer faksu (przekierowanie na email)
 
 Twoją rolą jest jedynie:
 
-- wskazanie osoby, która będzie umocowana jako prezes zarządu
 - opłacanie faktur
+- wskazanie osoby, która będzie umocowana jako prezes zarządu (wymagana będzie dostępność takiej osoby w 2 wskazane dni, przedstawienie dokumentu tożsamości i podpisanie kompletu dokumentów)
 
 #### możliwe lokalizacje dedykowanego podmiotu
 
