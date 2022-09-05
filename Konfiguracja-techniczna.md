@@ -35,8 +35,13 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
 - minimalna wielkość: 2 vCPU, 4 GB RAM (instancja typu CX21 w Hetzner Cloud, albo `t4g.medium` w Amazon Web Services)
 - system Ubuntu 22.04 LTS
 - stały adres IP
-- rekord "A" w konfiguracji domeny z tym adresem IP
-- obsługa poczty dla domeny - do wyboru: przez klienta we własnym zakresie, albo przez nas jako element [obsługi dedykowanego podmiotu](Dedykowana-spolka)
+
+#### konfiguracja DNS dla domeny
+
+- główny rekord "A" dla domeny ustawiony na adres IP nowej maszyny
+- rekord MX (umożliwiający obsługę poczty przychodzącej dla domeny) - do wyboru:
+   - obsługa poczty przez klienta we własnym zakresie (wówczas konfiguracja wg wytycznych dostawcy poczty klienta)
+   - obsługa poczty przez nas jako element [obsługi dedykowanego podmiotu](Dedykowana-spolka) (wówczas konfiguracja typowa dla [Home.pl](https://home.pl/poczta/))
 
 #### zewnętrzny firewall
 
