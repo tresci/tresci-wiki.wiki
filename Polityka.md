@@ -55,6 +55,6 @@ Typowy czas potrzebny na skuteczną promocję strony rozpoznawalnej w życiu pol
 
 Już po pierwszych 4-6 miesiącach działania, strona powinna być na tyle wiarygodna, aby nie być oceniana jako scam - a więc jej włączanie we własną działalność polityczną powinno dawać pozytywne (choć z początku słabo zauważalne) efekty.
 
-Tak naprawdę intensywność efektów bardzo silnie zależy od wydarzeń, których nie da się przewidzieć - np. niedawne zatrucie Odry zwiększyło zainteresowanie czytelników wiadomościami z zakresu polityki ekologicznej rządu o ponad 1000%, a osobom, które się w kluczowych kilkunastu dniach załapały na zbieżny przekaz polityczny, dodało popularność większą, niż wcześniejszy rok intensywnej pracy.
+Tak naprawdę intensywność efektów bardzo silnie zależy od wydarzeń, których nie da się przewidzieć - np. niedawne zatrucie Odry zwiększyło zainteresowanie czytelników wiadomościami z zakresu polityki ekologicznej rządu o ponad 1000%, a politykom, którzy się w najbardziej kluczowych kilku dniach załapali na narrację "PiS dopuścił do zatrucia Odry", dodało popularność większą, niż wcześniejszy rok intensywnej pracy.
 
 ## Ile to realnie kosztuje?
