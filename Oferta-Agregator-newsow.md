@@ -1,11 +1,27 @@
 ## Twój własny agregator newsów
 
+Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli podobnie do np. [Wykop.pl](https://www.wykop.pl/).
+
 #### cena
 
 - **200 zł netto miesięcznie**
 - 2000 zł netto rocznie
 - możliwość przejścia na wyższy pakiet w każdej chwili
-- wszelkie działania SEO/SEM, prace graficzne i usługi dodatkowe płatne osobno
+- oprawa graficzna, wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno
+
+#### zalety
+
+- **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
+- szybkie uruchomienie
+
+#### ograniczenia
+
+- brak pełnych wersji artykułów, jedynie ich skróty (różnej długości, zależnie od tego, co dane źródło wystawia przez RSS) i linki do stron źródłowych (z uwagi na konieczność zgodności z prawem autorskim)
+- wspólny serwer i adres IP (musisz w konfiguracji swojej domeny stworzyć rekord "A" z wartością `49.12.98.215`)
+- wygląd strony: tylko standardowy szablon (zobacz możliwości jego customizacji poniżej)
+- brak możliwości tworzenia własnych artykułów
+- brak możliwości edycji istniejących artykułów
+
 
 #### kiedy warto wybrać ten wariant?
 
@@ -13,16 +29,6 @@
 
 2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła pracować i zdobywać rozpoznawalność.
 
-#### szczegóły usługi
-
-Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli:
-
-   - **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
-   - brak pełnych wersji artykułów, jedynie ich skróty (różnej długości, zależnie od tego, co dane źródło wystawia przez RSS) i linki do stron źródłowych
-   - wspólny serwer i adres IP (musisz w konfiguracji swojej domeny stworzyć rekord "A" z wartością `49.12.98.215`)
-   - wygląd strony: tylko standardowy szablon (zobacz możliwości jego customizacji poniżej)
-   - brak możliwości dodawania własnych artykułów
-   - brak możliwości edycji istniejących artykułów
 
 #### możliwości customizacji naszego standardowego szablonu
 
