@@ -45,7 +45,7 @@ Zależnie od tego, z jakich usług cloudowych korzystasz, konfiguracja zewnętrz
 - w Hetzner Cloud możesz go po prostu wyłączyć
 - w AWS, Azure, czy Google Cloud musisz ustawić konkretne reguły
 
-Reguły:
+Reguły do skonfigurowania:
 
 - porty TCP 80 i 443 otwarte na cały świat (`0.0.0.0`)
 - port TCP 22 otwarty na sieć `62.21.0.0/17`
