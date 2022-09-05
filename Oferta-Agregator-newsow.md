@@ -1,4 +1,4 @@
-## Oferta: agregator newsów
+## Twój własny agregator newsów
 
 #### cena
 
