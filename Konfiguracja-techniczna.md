@@ -37,3 +37,16 @@ Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną 
 - stały adres IP
 - rekord "A" w konfiguracji domeny z tym adresem IP
 - obsługa poczty dla domeny - do wyboru: przez klienta we własnym zakresie, albo przez nas jako element [obsługi dedykowanego podmiotu](Dedykowana-spolka)
+
+#### zewnętrzny firewall
+
+Zależnie od tego, z jakich usług cloudowych korzystasz, konfiguracja zewnętrznego firewalla może wyglądać bardzo różnie:
+
+- w Hetzner Cloud możesz go po prostu wyłączyć
+- w AWS, Azure, czy Google Cloud musisz ustawić konkretne reguły
+
+Reguły:
+
+- porty TCP 80 i 443 otwarte na cały świat (`0.0.0.0`)
+- port TCP 22 otwarty na sieć `62.21.0.0/17`
+- cała reszta odcięta
