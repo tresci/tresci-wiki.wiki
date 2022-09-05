@@ -22,3 +22,12 @@
 
 - standardowo szablon dostępny jest w 3 wersjach kolorystycznych: czerwonej, niebieskiej i zielonej
 - za dopłatą możemy stworzyć dedykowaną wersję kolorystyczną, np. na wzór strony [spolecznosc.payload.pl](https://spolecznosc.payload.pl/)
+
+
+![obraz](https://user-images.githubusercontent.com/11279221/188470933-54d0be3d-c0cf-4235-9911-286dc210564a.png)
+
+
+![obraz](https://user-images.githubusercontent.com/11279221/188470676-32988463-aa3f-4a5a-a516-9093e4741879.png)
+
+
+![obraz](https://user-images.githubusercontent.com/11279221/188470459-738b6d9f-5001-43af-af42-591ff4cc44db.png)
