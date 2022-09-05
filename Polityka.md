@@ -26,17 +26,7 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
    - możesz wybrać [dowolny inny szablon html](https://themeforest.net/category/site-templates/entertainment) - ta opcja jest nieco droższa, gdyż wymaga ręcznego dopasowania szablonu, przemyślenia układu treści na stronie itp. (w zależności od Twojej wizji, może to zająć od kilkunastu do kilkuset godzin pracy)
    - możesz też połączyć nasze treści z już istniejącą stroną na bazie Wordpressa lub Joomli
 
-3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali pomocy Twojego informatyka, gdyż ze względów prawnych, zasoby takie jak:
-
-   - domena
-   - adres IP
-   - konto cloudowe (Hetzner Cloud, Amazon Web Services, Microsoft Azure lub inne)
-   - maszyna wirtualna z systemem Ubuntu (zobacz [wymagania](Nasze-rozwiazanie#wymagania-systemowe))
-
-   będą musiały być zarejestrowane na Ciebie - my tylko dostajemy do nich dostęp:
-
-   - na stałe do maszyny (ssh)
-   - na chwilę do konfiguracji DNS i ew. zewnętrznego firewalla (albo przekazujemy Ci szczegółowe instrukcje, co i jak skonfigurować)
+3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](Konfiguracja-techniczna) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
 
 4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](Dedykowana-spolka), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym.
 
