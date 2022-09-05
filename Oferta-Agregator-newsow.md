@@ -4,26 +4,27 @@
 
 - **200 zł netto miesięcznie**
 - 2000 zł netto rocznie
-- wszelkie działania SEO/SEM i usługi dodatkowe płatne osobno
+- możliwość przejścia na wyższy pakiet w każdej chwili
+- wszelkie działania SEO/SEM, prace graficzne i usługi dodatkowe płatne osobno
 
 #### kiedy warto wybrać ten wariant?
 
-1. Planujesz intensywną promocję w perspektywie 2 lat lub późniejszej, a przez ten czas chcesz "wyhodować" własne serwisy informacyjne minimalnym kosztem.
+1. Planujesz intensywną promocję w perspektywie roku lub późniejszej, a przez ten czas chcesz minimalnym kosztem "wyhodować" własne media informacyjne, w których będziesz miał naturalne pole dla swoich treści światopoglądowych.
 
-2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła zdobywać rozpoznawalność.
+2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła pracować i zdobywać rozpoznawalność.
 
 #### szczegóły usługi
 
 Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli:
 
+   - **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
    - brak pełnych wersji artykułów, jedynie ich skróty (różnej długości, zależnie od tego, co dane źródło wystawia przez RSS) i linki do stron źródłowych
-   - wspólny serwer
-   - wspólny adres IP (musisz w konfiguracji swojej domeny stworzyć rekord "A" z wartością `49.12.98.215`)
-   - tylko wspólny szablon (zobacz możliwości jego customizacji poniżej)
+   - wspólny serwer i adres IP (musisz w konfiguracji swojej domeny stworzyć rekord "A" z wartością `49.12.98.215`)
+   - wygląd strony: tylko standardowy szablon (zobacz możliwości jego customizacji poniżej)
    - brak możliwości dodawania własnych artykułów
    - brak możliwości edycji istniejących artykułów
 
-#### możliwości customizacji standardowego szablonu
+#### możliwości customizacji naszego standardowego szablonu
 
 1. Standardowo szablon dostępny jest w 3 wersjach kolorystycznych: czerwonej, niebieskiej i zielonej (przykładowe widoki poniżej).
 
@@ -32,7 +33,7 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - czyli:
    - pełny (patrz pierwsze 2 przykłady)
    - uproszczony (ukryta lista kategorii tematycznych, szerszy slider ze zdjęciami)
 
-2. Za niewielką dopłatą możemy stworzyć dedykowaną wersję kolorystyczną, np. na wzór strony [spolecznosc.payload.pl](https://spolecznosc.payload.pl/)
+2. Za dopłatą 150 zł netto możemy stworzyć dedykowaną wersję kolorystyczną, np. na wzór strony [spolecznosc.payload.pl](https://spolecznosc.payload.pl/)
 
 #### kolorystyka czerwona, pełna wersja strony
 
