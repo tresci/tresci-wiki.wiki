@@ -33,7 +33,7 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
    - konto cloudowe (Hetzner Cloud, Amazon Web Services, Microsoft Azure lub inne)
    - maszyna wirtualna z systemem Ubuntu (zobacz [wymagania](Nasze-rozwiazanie#wymagania-systemowe))
 
-będą musiały być zarejestrowane na Ciebie - my tylko dostajemy do nich dostęp:
+   będą musiały być zarejestrowane na Ciebie - my tylko dostajemy do nich dostęp:
 
    - na stałe do maszyny (ssh)
    - na chwilę do konfiguracji DNS i ew. zewnętrznego firewalla (albo przekazujemy Ci szczegółowe instrukcje, co i jak skonfigurować)
