@@ -1,4 +1,7 @@
-Tworząc Twój własny serwis informacyjny, możemy przygotować dla Ciebie odpowiednią oprawę graficzną, albo możesz przygotować ją sam. Poniżej znajdziesz szczegółowe wytyczne.
+Tworząc Twój własny serwis informacyjny, możemy przygotować dla Ciebie odpowiednią oprawę graficzną, albo możesz przygotować ją sam. Poniżej znajdziesz szczegółowe wytyczne dotyczące minimalnej oprawy.
+
+Jeśli zależy Ci na czymś więcej i szukasz odpowiedniego szablonu html, zajrzyj na [tą stronę](https://themeforest.net/category/site-templates/entertainment) - znajdziesz tam kilkaset bardzo dobrej jakości szablonów.
+
 
 #### od czego zacząć?
 
