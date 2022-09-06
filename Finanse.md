@@ -37,7 +37,7 @@ Na budowanie wiarygodności składają się m.in.:
 
 - działania SEO i SEM, prowadzące do uzyskania widoczności i w miarę dobrych pozycji w wyszukiwarkach (głównie Google) - nie muszą to być koniecznie pierwsze strony, w zupełności wystarczy aby Twoja strona dla wielu fraz związanych z jej tematyką znajdowała się w pierwszej setce wyników
 
-- wspominanie nazwy domeny (i tylko nazwy domeny, bez kompletnego linka) w komentarzach na innych stronach branżowych i ogólnie wszędzie, gdzie Twoja wypowiedź ma szanse być zacytowana przez inne osoby - co długofalowo buduje zarówno ruch organiczny jak i świadomość marki wśród osób z branży
+- wspominanie nazwy domeny (i w przypadku tego typu stron, tylko nazwy domeny, bez kompletnego linka, aby nie być posądzonym np. o kryptoreklamę) w komentarzach na innych stronach branżowych i ogólnie wszędzie, gdzie Twoja wypowiedź ma szanse być zacytowana przez inne osoby - co długofalowo buduje zarówno ruch organiczny jak i świadomość marki wśród osób z branży
 
 Pierwsze z tych działań jesteśmy w stanie dla Ciebie zrealizować z pomocą naszych partnerów (albo przekazać Ci do nich bezpośredni kontakt). Reszta musi już ściśle bazować na Twoich konkretnych wypowiedziach, najlepiej odnoszących się do bieżących zdarzeń na giełdzie, stąd musisz się tym zająć samodzielnie.
 
