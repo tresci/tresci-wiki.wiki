@@ -11,7 +11,7 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - podobn
 
 #### zalety
 
-- **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
+- **możliwość ścisłego [dopasowania tematyki](Lista-dziedzin) prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
 - szybkie uruchomienie
 
 #### ograniczenia
