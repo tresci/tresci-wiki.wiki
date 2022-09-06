@@ -9,7 +9,7 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 
 #### zalety
 
-- do 10 osobnych serwisów informacyjnych - możliwość np. stworzenia osobnych brandów lub działów tematycznych dla polityki krajowej, zagranicznej, ekologicznej, energetycznej itp. na wzór dużych wydawnictw
+- do **10 osobnych serwisów informacyjnych** - możliwość np. stworzenia osobnych brandów lub działów tematycznych dla polityki krajowej, zagranicznej, ekologicznej, energetycznej itp. na wzór dużych wydawnictw
 - **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
 - zawsze **pełne, odbrandowane wersje artykułów** (tj. przepisane automatycznie w taki sposób, aby ukryć ich autorstwo, usunąć linki do innych artykułów, reklamy i inne zbędne elementy)
 - **możliwość publikacji Twoich własnych artykułów**
@@ -33,7 +33,7 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 
 #### ograniczenia
 
-- zaawansowane działania SEO/SEM (dedykowane pod konkretnego klienta) płatne osobno (wg cennika wybranego dostawcy)
+- zaawansowane działania SEO/SEM (dedykowane pod konkretnego klienta) płatne osobno (wg cenników dostawców)
 
 
 #### kiedy warto wybrać ten wariant?
