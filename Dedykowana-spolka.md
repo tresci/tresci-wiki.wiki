@@ -14,10 +14,16 @@ Dlatego też z pomocą naszych [partnerów](https://biuro29.pl/) oferujemy Ci ko
 - dedykowany stacjonarny numer telefonu (przekierowanie rozmów na telefon komórkowy, lub odbieranie przez pracownika wg przekazanego schematu rozmowy)
 - dedykowany numer faksu (przekierowanie na email)
 
+A w pakiecie [Agencja informacyjna](Oferta-Agencja-informacyjna) dodatkowo:
+
+- rejestracja dedykowanej spółki jako wydawcy w sądowym Rejestrze Dzienników i Czasopism
+- stworzenie brandu wydawcy (domena, prosta strona www, oprawa graficzna, ogłoszenia rekrutacyjne w Internecie, inne pozory realnie działającej redakcji)
+
 Twoją rolą jest jedynie:
 
 - opłacanie faktur
 - wskazanie osoby, która będzie umocowana jako prezes zarządu (wymagane będzie 2-krotne osobiste stawienie się w Poznaniu we wcześniej umówione dni, przedstawienie dokumentu tożsamości i podpisanie kompletu dokumentów)
+- wskazanie osoby, która będzie umocowana jako redaktor naczelny (wymagania analogiczne)
 
 #### możliwe lokalizacje dedykowanego podmiotu
 
