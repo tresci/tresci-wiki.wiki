@@ -12,7 +12,7 @@ Pojedynczy serwis informacyjny z pełnymi, odbrandowanymi wersjami artykułów.
 #### zalety
 
 - **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
-- zawsze pełne, odbrandowane wersje artykułów (tj. przepisane automatycznie w taki sposób, aby ukryć ich pochodzenie, usunąć linki do innych artykułów, reklamy i inne niepotrzebne elementy)
+- zawsze pełne, odbrandowane wersje artykułów (tj. przepisane automatycznie w taki sposób, aby ukryć ich autorstwo, usunąć linki do innych artykułów, reklamy i inne zbędne elementy)
 - **możliwość publikacji Twoich własnych artykułów**
 - możliwość ręcznej edycji oryginalnych artykułów
 - możliwość automatycznego dodawania linków do wskazanych słów kluczowych
