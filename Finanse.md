@@ -12,7 +12,7 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 ## Jak wygląda współpraca z nami?
 
-1. Zaczynamy od **omówienia Twojej szczegółowej strategii inwestycyjnej** w kontekście tego, jak można ją połączyć z umiejętnym eksponowaniem (prawdziwych!) pozytywnych lub negatywnych informacji o wybranych spółkach.
+1. Zaczynamy od **omówienia Twojej szczegółowej strategii inwestycyjnej** w kontekście tego, jak można ją połączyć z umiejętnym eksponowaniem (koniecznie prawdziwych!) pozytywnych lub negatywnych informacji o wybranych spółkach.
 
 2. Następnie **omawiamy Twoją wizję artystyczną**:
 
