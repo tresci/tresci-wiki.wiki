@@ -33,4 +33,4 @@ Pojedynczy serwis informacyjny z pełnymi, odbrandowanymi wersjami artykułów.
 
 #### kiedy warto wybrać ten wariant?
 
-Chcesz jak najszybciej zacząć promowanie swojej kariery politycznej, produktu albo poglądów na jakąś sprawę. Nie masz czasu na powolne "hodowanie", bo chcesz zacząć na nim zyskiwać już w perspektywie kilku miesięcy (w przeciwnym razie zainteresuj się [tańszym pakietem](Oferta-Agregator-newsow)).
+Chcesz jak najszybciej zacząć promowanie swojej kariery politycznej, produktu albo poglądów na jakąś sprawę. Nie masz czasu na powolne "hodowanie" serwisu informacyjnego, bo chcesz zacząć na nim zyskiwać już w perspektywie kilku miesięcy (w przeciwnym razie zainteresuj się [tańszym pakietem](Oferta-Agregator-newsow)).
