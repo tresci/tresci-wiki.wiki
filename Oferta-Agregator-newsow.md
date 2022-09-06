@@ -29,7 +29,7 @@ Pojedynczy serwis informacyjny działający w trybie agregatora newsów - podobn
 
 1. Planujesz intensywną promocję w perspektywie roku lub późniejszej, a przez ten czas chcesz możliwie niewielkim kosztem "wyhodować" własne media informacyjne, w których będziesz miał naturalne pole dla swoich treści światopoglądowych.
 
-2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła pracować i powoli zdobywać rozpoznawalność.
+2. Nie masz jeszcze szczegółowej wizji docelowych działań promocyjnych, ale chcesz już zacząć jakieś konkretne działania, aby Twoja domena zaczęła pracować i powoli zdobywać rozpoznawalność (ten poziom usługi w zupełności wystarczy do tego, aby zbudować historię treści w Google, Bingu i innych wyszukiwarkach).
 
 
 #### możliwości customizacji naszego standardowego szablonu
