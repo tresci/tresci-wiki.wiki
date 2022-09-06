@@ -27,7 +27,7 @@ Pojedynczy serwis informacyjny z pełnymi, odbrandowanymi wersjami artykułów.
 
 - założenie i obsługa [dedykowanej spółki](Dedykowana-spolka) płatne osobno (możemy też skorzystać z już istniejącej spółki, jeśli taką posiadasz)
 - rozwój reguł przepisywania tekstu, oraz wszelkie inne prace wymagające pomocy programisty, płatne osobno (120 zł netto za godzinę pracy)
-- zaawansowane działania SEO/SEM (dedykowane pod konkretnego klienta) płatne osobno (wg cennika wybranego dostawcy)
+- zaawansowane działania SEO/SEM (dedykowane pod konkretnego klienta) płatne osobno (wg cenników dostawców)
 - brak wsparcia moderatorów (na wypadek nieprawidłowej klasyfikacji jakiegoś artykułu)
 
 
