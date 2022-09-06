@@ -19,7 +19,7 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 - rozwój reguł przekształceń tekstów i inna pomoc programisty w cenie usługi
 - możliwość użycia [własnego szablonu html](https://themeforest.net/category/site-templates/entertainment) (integracja 2 dowolnych szablonów html z Themeforest w cenie usługi, integracja kolejnych płatna osobno 120 zł netto za godzinę pracy)
 - możliwość integracji naszych mechanizmów z Wordpressem lub Joomlą (płatne osobno 120 zł netto za godzinę pracy)
-- dedykowany serwer (koszty infrastruktury płatne osobno, bezpośrednio do dostawcy)
+- dedykowany serwer (infrastruktura [Hetzner Cloud](https://www.hetzner.com/cloud) w cenie usługi, w przypadku wyboru innego dostawcy koszty infrastruktury płatne osobno, bezpośrednio do dostawcy)
 - dedykowany adres IP
 - możliwość hostowania każdego z serwisów na osobnym serwerze i adresie IP
 - pełna [oprawa graficzna](Oprawa-graficzna) w cenie usługi
