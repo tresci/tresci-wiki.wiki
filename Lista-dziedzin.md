@@ -1,4 +1,4 @@
-Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworzone modele analityczne pozwalające na dogłębną analizę tekstu.
+Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworzone [modele analityczne](Modele-analityczne) pozwalające na dogłębną analizę tekstu.
 
 ### Celebryci
 
