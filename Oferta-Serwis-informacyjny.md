@@ -11,7 +11,7 @@ Pojedynczy serwis informacyjny z pełnymi, odbrandowanymi wersjami artykułów.
 
 #### zalety
 
-- **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
+- **możliwość ścisłego [dopasowania tematyki](Lista-dziedzin) prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
 - zawsze **pełne, odbrandowane wersje artykułów** (tj. przepisane automatycznie w taki sposób, aby ukryć ich autorstwo, usunąć linki do innych artykułów, reklamy i inne zbędne elementy)
 - **możliwość publikacji Twoich własnych artykułów**
 - **możliwość ręcznej edycji oryginalnych artykułów**
