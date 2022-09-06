@@ -12,9 +12,9 @@ Pojedynczy serwis informacyjny z pełnymi, odbrandowanymi wersjami artykułów.
 #### zalety
 
 - **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
-- zawsze pełne, odbrandowane wersje artykułów (tj. przepisane automatycznie w taki sposób, aby ukryć ich autorstwo, usunąć linki do innych artykułów, reklamy i inne zbędne elementy)
+- zawsze **pełne, odbrandowane wersje artykułów** (tj. przepisane automatycznie w taki sposób, aby ukryć ich autorstwo, usunąć linki do innych artykułów, reklamy i inne zbędne elementy)
 - **możliwość publikacji Twoich własnych artykułów**
-- możliwość ręcznej edycji oryginalnych artykułów
+- **możliwość ręcznej edycji oryginalnych artykułów**
 - możliwość automatycznego dodawania linków do wskazanych słów kluczowych
 - możliwość zdefiniowania dowolnych przekształceń tekstów (np. z [takiego](https://polityka.co.pl/tusk-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html) na [taki](https://smerfy.eu/papa-nie-ma-watpliwosci-kto-wygra-wybory-ostatecznie-dobro-zawsze-zwycieza-121242.html))
 - możliwość użycia [własnego szablonu html](https://themeforest.net/category/site-templates/entertainment) (integracja płatna osobno 120 zł netto za godzinę pracy)
