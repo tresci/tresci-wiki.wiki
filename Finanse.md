@@ -1,6 +1,6 @@
-## Chcesz zostać skutecznym inwestorem giełdowym?
+## Chcesz być naprawdę skutecznym inwestorem giełdowym...
 
-##### A nie masz żadnej wiedzy insiderskiej?
+##### ...a nie masz żadnej wiedzy insiderskiej?
 
 Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://polityka.co.pl/):
 
