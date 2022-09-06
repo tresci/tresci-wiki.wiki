@@ -1,8 +1,8 @@
 Z uwagi na ograniczenia prawne, możemy uruchomić Twoją stronę informacyjną na 2 sposoby:
 
-1. Jako w pełni legalny agregator newsów (podobnie jak np. [Wykop](https://www.wykop.pl/)) - wówczas wyświetlane są tylko fragmenty oryginalnych artykułów udostępniane przez mechanizm RSS, a pod każdym artykułem znajduje się link do wersji oryginalnej.
+1. Jako w pełni legalny [agregator newsów](Oferta-Agregator-newsow) (podobnie jak np. [Wykop](https://www.wykop.pl/)) - wówczas wyświetlane są tylko fragmenty oryginalnych artykułów udostępniane przez mechanizm RSS, a pod każdym artykułem znajduje się link do wersji oryginalnej.
 
-2. Jako **samodzielną stronę, z własnymi treściami** - nadal są to artykuły pobrane wcześniej z innych stron (i odpowiednio przepisane, aby nie mogły być wprost rozpoznane jako duplikaty), więc:
+2. Jako **[samodzielną stronę](Oferta-Serwis-informacyjny), z własnymi treściami** - nadal są to artykuły pobrane wcześniej z innych stron (i odpowiednio przepisane, aby nie mogły być wprost rozpoznane jako duplikaty), więc:
 
    - [ktoś](Dedykowana-spolka) musi się podpisać pod taką stroną (my tylko udostępniamy technologię i gotowe do wykorzystania dane, oraz bieżącą obsługę techniczną)
    - ktoś musi być właścicielem zasobów takich jak domena, adres IP, konto cloudowe, maszyna wirtualna i ew. innych
