@@ -31,30 +31,22 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 ## Ile czasu potrzeba, aby wypromować wiarygodne źródło informacji?
 
-O ile samo uruchomienie nowej strony da się zrealizować w ciągu jednego dnia, o tyle budowanie wiarygodności jest procesem długotrwałym - zwłaszcza dla stron o charakterze politycznym lub opiniotwórczym, gdzie sporo czytelników samodzielnie weryfikuje wiek strony, jej popularność, realne istnienie wydawcy itd.
+O ile samo uruchomienie nowej strony da się zrealizować w ciągu jednego dnia, o tyle budowanie wiarygodności jest procesem długotrwałym - zwłaszcza dla stron o charakterze giełdowo-inwestycyjnym, gdzie sporo czytelników samodzielnie weryfikuje wiek strony, jej popularność, realne istnienie wydawcy itd.
 
 Na budowanie wiarygodności składają się m.in.:
 
 - działania SEO i SEM, prowadzące do uzyskania widoczności i w miarę dobrych pozycji w wyszukiwarkach (głównie Google) - nie muszą to być koniecznie pierwsze strony, w zupełności wystarczy aby Twoja strona dla wielu fraz związanych z jej tematyką znajdowała się w pierwszej setce wyników
 
-- popularyzacja linków do poszczególnych artykułów w mediach społecznościowych, oraz w komentarzach do innych artykułów (na innych stronach) - przy czym nie tylko samych linków, ale **opinii w różnych sprawach, zawierających link jako naturalne poszerzenie wypowiedzi**
+- wspominanie nazwy domeny (i tylko nazwy domeny, bez kompletnego linka) w komentarzach na innych stronach branżowych i ogólnie wszędzie, gdzie Twoja wypowiedź ma szanse być zacytowana przez inne osoby - co długofalowo buduje zarówno ruch organiczny jak i świadomość marki wśród osób z branży
 
-- wspominanie nazwy domeny w różnego rodzaju wypowiedziach, wywiadach, na plakatach, bannerach itp. (najlepiej w formie luźnego cytowania wypowiedzi przeczytanej właśnie na tej stronie) - po pierwsze buduje to ruch organiczny, po drugie wypowiedzi takie mają szansę na powtórzenie przez "prawdziwych" dziennikarzy, a tym samym utrwalenie linków do Twojej strony już przez nich jako pierwotne źródło
+Pierwsze z tych działań jesteśmy w stanie dla Ciebie zrealizować z pomocą naszych partnerów (albo przekazać Ci do nich bezpośredni kontakt). Reszta musi już ściśle bazować na Twoich konkretnych wypowiedziach, najlepiej odnoszących się do bieżących zdarzeń na giełdzie, stąd musisz się tym zająć samodzielnie.
 
-Pierwsze z tych działań jesteśmy w stanie dla Ciebie zrealizować z pomocą naszych partnerów (albo przekazać Ci do nich bezpośredni kontakt). Pozostałe działania muszą już ściśle bazować na Twoich konkretnych wypowiedziach, stąd musisz się nimi zająć samodzielnie, lub z pomocą własnych asystentów.
-
-Typowy czas potrzebny na skuteczną promocję strony rozpoznawalnej w życiu politycznym i dającej zauważalne korzyści, oceniamy na 1.5 do 2 lat, zakładając intensywne działania opiniotwórcze z Twojej strony.
-
-## Kiedy mógłbym zacząć promować samego siebie, lub moje idee?
-
-Już po pierwszych 4-6 miesiącach działania, strona powinna być na tyle wiarygodna, aby nie być oceniana jako scam - a więc jej włączanie we własną działalność polityczną powinno dawać pozytywne (choć z początku słabo zauważalne) efekty.
-
-Tak naprawdę intensywność efektów bardzo silnie zależy od wydarzeń, których nie da się przewidzieć - np. niedawne zatrucie Odry zwiększyło zainteresowanie czytelników wiadomościami z zakresu polityki ekologicznej rządu o ponad 1000%, a politykom, którzy się w najbardziej kluczowych kilku dniach załapali na narrację "PiS dopuścił do zatrucia Odry", dodało popularność większą, niż wcześniejszy rok intensywnej pracy.
+Typowy czas potrzebny na skuteczną promocję strony, która nie będzie przez innych specjalistów z branży rozpoznawana i traktowana jako scam, oceniamy na 5 do 9 miesięcy, zależnie od dynamiki wydarzeń w tym okresie (a więc de facto od szczęścia: im intensywniej będzie się działo, tym lepiej dla jej wiarygodności).
 
 ## Ile to realnie kosztuje?
 
 Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
 
 - [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć przygotowywać grunt pod przyszłe, bardziej intensywne działania i budować historię pożądanych treści w Google i innych wyszukiwarkach
-- [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, stanowiący zauważalne wsparcie w budowaniu kariery politycznej** już za 2000 zł netto miesięcznie
-- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej złożonych potrzebach, np. polityków i ugrupowań o poglądach skrajnych, które należy delikatnie "wmasowywać" od różnych stron, na 10 osobnych serwisów informacyjnych
+- [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, umożliwiający publikowanie własnych artykułów i kreowanie sprzyjających sytuacji inwestycyjnych** już za 2000 zł netto miesięcznie
+- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej specjalistycznych i złożonych potrzebach, np. do prowadzenia systematycznej walki z określonymi spółkami i nakreślania z wielu stron ich wad i słabych punktów
