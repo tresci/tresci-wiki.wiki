@@ -9,8 +9,8 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 
 #### zalety
 
-- do **10 osobnych serwisów informacyjnych** - możliwość np. stworzenia osobnych brandów lub [działów tematycznych](Lista-dziedzin) dla polityki krajowej, zagranicznej, ekologicznej, energetycznej itp. na wzór dużych wydawnictw
-- **możliwość ścisłego dopasowania tematyki prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
+- do **10 osobnych serwisów informacyjnych** - możliwość np. stworzenia osobnych brandów lub działów tematycznych dla polityki krajowej, zagranicznej, ekologicznej, energetycznej itp. na wzór dużych wydawnictw
+- **możliwość ścisłego [dopasowania tematyki](Lista-dziedzin) prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
 - zawsze **pełne, odbrandowane wersje artykułów** (tj. przepisane automatycznie w taki sposób, aby ukryć ich autorstwo, usunąć linki do innych artykułów, reklamy i inne zbędne elementy)
 - **możliwość publikacji Twoich własnych artykułów**
 - **możliwość ręcznej edycji oryginalnych artykułów**
