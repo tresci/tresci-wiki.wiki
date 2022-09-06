@@ -4,9 +4,9 @@
 
 Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://polityka.co.pl/):
 
-![Polityka.co.pl](https://user-images.githubusercontent.com/11279221/188328244-f63f86a4-1536-403b-aeb5-380bb7052d65.png)
+<img src="https://user-images.githubusercontent.com/11279221/188328244-f63f86a4-1536-403b-aeb5-380bb7052d65.png" alt="Polityka.co.pl" width="60%">
 
-Przewagą naszych serwisów jest **możliwość bardzo precyzyjnego dopasowania ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do Twoich silnych stron jako polityka, oraz do światopoglądu, jaki chcesz pokazać swoim przyszłym wyborcom.**
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do Twoich silnych stron jako polityka, oraz do światopoglądu, jaki chcesz pokazać swoim przyszłym wyborcom.**
 
 Mogą to być teksty o dowolnie wybranym zabarwieniu:
 
