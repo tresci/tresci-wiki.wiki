@@ -58,3 +58,9 @@ Już po pierwszych 4-6 miesiącach działania, strona powinna być na tyle wiary
 Tak naprawdę intensywność efektów bardzo silnie zależy od wydarzeń, których nie da się przewidzieć - np. niedawne zatrucie Odry zwiększyło zainteresowanie czytelników wiadomościami z zakresu polityki ekologicznej rządu o ponad 1000%, a politykom, którzy się w najbardziej kluczowych kilku dniach załapali na narrację "PiS dopuścił do zatrucia Odry", dodało popularność większą, niż wcześniejszy rok intensywnej pracy.
 
 ## Ile to realnie kosztuje?
+
+Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
+
+- [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć przygotowywać grunt pod przyszłe, bardziej intensywne działania i budować historię pożądanych treści w Google i innych wyszukiwarkach
+- [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, stanowiący zauważalne wsparcie w budowaniu kariery politycznej** już za 2000 zł netto miesięcznie
+- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej złożonych potrzebach, np. polityków i ugrupowań o poglądach skrajnych, które należy delikatnie "wmasowywać" od różnych stron, na 10 osobnych serwisów informacyjnych
