@@ -29,7 +29,7 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 
 - założenie i obsługa [dedykowanej spółki](Dedykowana-spolka) w cenie usługi
 - **rejestracja dedykowanej spółki jako wydawcy** w sądowym Rejestrze Dzienników i Czasopism w cenie usługi
-- stworzenie brandu wydawcy (domena, prosta strona www, oprawa graficzna, ogłoszenia rekrutacyjne w Internecie) w cenie usługi
+- stworzenie brandu wydawcy (domena, prosta strona www, oprawa graficzna, ogłoszenia rekrutacyjne w Internecie, inne pozory realnie działającej redakcji) w cenie usługi
 
 #### ograniczenia
 
