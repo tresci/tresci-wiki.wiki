@@ -1,6 +1,6 @@
 ## Chcesz zmienić sposób postrzegania jakiegoś kraju przez Polaków?
 
-##### Albo zacząć podgrzewać nastroje przed jakimś istotnym wydarzeniem: wyborami, operacją wojskową itp.?
+##### Albo zacząć podgrzewać nastroje przed jakimś istotnym wydarzeniem?
 
 Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://ukraina.co.pl/):
 
@@ -10,13 +10,9 @@ Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania
 
 Mogą to być teksty o dowolnie wybranym zabarwieniu:
 
-- światopoglądowym - wykorzystujące pozytywne lub negatywne zwyczaje, z którymi utożsamiane jest dane społeczeństwo
-
-
-
-od skrajnie lewicowych, przez centrum, po skrajnie populistyczno-prawicowe
-- gospodarczym - od totalnego "czy się stoi czy się leży", przez umiarkowanie lewicujące teksty na poziomie Krytyki Politycznej, przez różne źródła neutralne, aż po Konfederację
-- wojennym - opcja prorosyjska, proukraińska, proniemiecka, lub dowolna, dla której znajdziemy jakieś źródłowe teksty wysokiej jakości
+- światopoglądowym - wykorzystujące pozytywne lub negatywne zwyczaje, z którymi utożsamiany jest dany kraj lub jego społeczeństwo (np. alkoholicy, złodzieje samochodów, świetni kochankowie, mistrzowie kuchni itd.)
+- gospodarczym - nt. realnego, bieżącego wpływu tego kraju na różne doraźne korzyści Polski i Polaków
+- wojennym - korzystającym z argumentów patriotycznych (w szczególności nt. różnych starych konfliktów: Hitler, OUN-UPA)
 
 W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
