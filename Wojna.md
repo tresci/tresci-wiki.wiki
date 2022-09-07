@@ -47,7 +47,7 @@ Sposób budowania wiarygodności bardzo ściśle zależy od linii polaryzacyjnej
 
 Metody budowania wiarygodności od strony czysto technicznej są zbliżone do innych dziedzin życia, natomiast bardzo różnią się na poziomie sposobu konstruowania przekazu - o ile w większości pozostałych dziedzin chodzi o wywołanie u czytelnika emocji pozytywnych, będących "przekaźnikiem" wtłaczanych mu idei, o tyle tutaj "przekaźnikiem" są emocje negatywne i ogólne rozchwianie emocjonalne (czyli stan zbliżony do histerii, w którym własne uprzedzenia i przekazywane emocje negatywne jak najsilniej przesłaniają merytorykę).
 
-Z uwagi na powyższe, odradzamy wszelkie działania SEM (jest to niepotrzebne palenie pieniędzy), oraz ograniczenie działań SEO do minimum (do podstawowej widoczności w wyszukiwarkach) - budując przekaz silnie emocjonalny, ruch organiczny jest bezwartościowy, celem jest przyciągnięcie użytkowników już jakoś "striggerowanych", najlepiej poprzez wymianę linków pomiędzy różnymi przekazami, w różnych typach mediów. Jeśli podejdziesz do tego we właściwy sposób, już pod koniec pierwszego miesiąca działania serwisu powinieneś osiągać zauważalne efekty.
+Z uwagi na powyższe, odradzamy wszelkie działania SEM (jest to niepotrzebne palenie pieniędzy), oraz ograniczenie działań SEO do minimum (do zapewnienia podstawowej widoczności w wyszukiwarkach) - budując przekaz silnie emocjonalny, ruch organiczny jest bezwartościowy, celem jest przyciągnięcie użytkowników już czymś "striggerowanych", najlepiej poprzez wymianę linków pomiędzy różnymi przekazami, w różnych typach mediów. Jeśli podejdziesz do tego we właściwy sposób, już pod koniec pierwszego miesiąca działania serwisu powinieneś osiągać zauważalne efekty.
 
 ## Ile to realnie kosztuje?
 
