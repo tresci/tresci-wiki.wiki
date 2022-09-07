@@ -1,18 +1,20 @@
-## Chcesz zmienić sposób postrzegania przez Polaków jakiegoś kraju?
+## Chcesz zmienić sposób postrzegania jakiegoś kraju przez Polaków?
 
-
-
-##### A może dopiero zaczynasz swoją karierę polityczną i dopiero budujesz rozpoznawalność?
+##### Albo zacząć podgrzewać nastroje przed jakimś istotnym wydarzeniem: wyborami, operacją wojskową itp.?
 
 Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://ukraina.co.pl/):
 
 <img src="https://user-images.githubusercontent.com/11279221/188653962-c07333f3-78af-4caa-b2f1-0a6b583b1b5b.png" alt="Ukraina.co.pl" width="60%">
 
-Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do Twoich silnych stron jako polityka, oraz do światopoglądu, jaki chcesz pokazać swoim przyszłym wyborcom.**
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do narracji politycznej i etnicznej, jaką chcesz wzmacniać.**
 
 Mogą to być teksty o dowolnie wybranym zabarwieniu:
 
-- światopoglądowym - od skrajnie lewicowych, przez centrum, po skrajnie populistyczno-prawicowe
+- światopoglądowym - wykorzystujące pozytywne lub negatywne zwyczaje, z którymi utożsamiane jest dane społeczeństwo
+
+
+
+od skrajnie lewicowych, przez centrum, po skrajnie populistyczno-prawicowe
 - gospodarczym - od totalnego "czy się stoi czy się leży", przez umiarkowanie lewicujące teksty na poziomie Krytyki Politycznej, przez różne źródła neutralne, aż po Konfederację
 - wojennym - opcja prorosyjska, proukraińska, proniemiecka, lub dowolna, dla której znajdziemy jakieś źródłowe teksty wysokiej jakości
 
