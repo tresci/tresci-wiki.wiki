@@ -11,14 +11,14 @@ Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania
 Mogą to być teksty o dowolnie wybranym zabarwieniu:
 
 - światopoglądowym - wykorzystujące pozytywne lub negatywne zwyczaje, z którymi utożsamiany jest dany kraj lub jego społeczeństwo (np. alkoholicy, złodzieje samochodów, świetni kochankowie, mistrzowie kuchni itd.)
-- gospodarczym - nt. realnego, bieżącego wpływu tego kraju na różne doraźne korzyści Polski i Polaków
+- gospodarczym - nt. realnego, bieżącego wpływu tego kraju na różne doraźne korzyści Polski i Polaków (np. [pieniądze z KPO](Lista-dziedzin#polityka) blokowane przez zagranicznych polityków)
 - wojennym - korzystającym z argumentów patriotycznych (w szczególności nt. różnych starych konfliktów: Hitler, OUN-UPA)
 
 W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
-1. Zaczynamy od **dogadania Twojej szczegółowej wizji na karierę polityczną**, oraz dopasowania do niej odpowiednich źródeł danych - takich, których światopogląd wyrażany w kolejnych artykułach będzie się pokrywać z przekazem, z jakim chcesz dopierać do wyborców.
+1. Zaczynamy od **dogadania Twojej szczegółowej narracji**, oraz dopasowania do niej odpowiednich źródeł danych - takich, których światopogląd wyrażany w kolejnych artykułach będzie się z tą narracją pokrywać. Tak, aby większość pracy robił za Ciebie ktoś inny.
 
 2. Następnie **omawiamy Twoją wizję artystyczną**:
 
@@ -37,30 +37,22 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 ## Ile czasu potrzeba, aby wypromować wiarygodne źródło informacji?
 
-O ile samo uruchomienie nowej strony da się zrealizować w ciągu jednego dnia, o tyle budowanie wiarygodności jest procesem długotrwałym - zwłaszcza dla stron o charakterze politycznym lub opiniotwórczym, gdzie sporo czytelników samodzielnie weryfikuje wiek strony, jej popularność, realne istnienie wydawcy itd.
+Sposób budowania wiarygodności bardzo ściśle zależy od linii polaryzacyjnej, wokół której chcesz tą wiarygodność budować. Przykładowo, treści:
 
-Na budowanie wiarygodności składają się m.in.:
+- o charakterze wojskowo-wojennym
+- związane z Ukrainą i tematyką uchodźców (niekoniecznie z Ukrainy)
+- inne budujące narrację negatywną wobec kogokolwiek
 
-- działania SEO i SEM, prowadzące do uzyskania widoczności i w miarę dobrych pozycji w wyszukiwarkach (głównie Google) - nie muszą to być koniecznie pierwsze strony, w zupełności wystarczy aby Twoja strona dla wielu fraz związanych z jej tematyką znajdowała się w pierwszej setce wyników
+"łapią" już po pierwszych 2-3 tygodniach działania strony. A jednocześnie treści operujące na pozytywnych emocjach i budujące pozytywną narrację są wielokrotnie częściej podważane i atakowane. Ilość potrzebnego czasu przy tematyce ogólno-wojskowej zależy więc bardzo ściśle od tego, co dokładnie chcesz osiągnąć. Porozmawiamy o szczegółach na etapie rozmowy o Twojej wizji i celach.
 
-- popularyzacja linków do poszczególnych artykułów w mediach społecznościowych, oraz w komentarzach do innych artykułów (na innych stronach) - przy czym nie tylko samych linków, ale **opinii w różnych sprawach, zawierających link jako naturalne poszerzenie wypowiedzi**
+Metody budowania wiarygodności od strony czysto technicznej są zbliżone do innych dziedzin życia, natomiast bardzo różnią się na poziomie sposobu konstruowania przekazu - o ile w większości pozostałych dziedzin chodzi o wywołanie u czytelnika emocji pozytywnych, będących "przekaźnikiem" wtłaczanych mu idei, o tyle tutaj "przekaźnikiem" są emocje negatywne i ogólne rozchwianie emocjonalne (czyli stan, w którym emocje negatywne przesłaniają merytorykę).
 
-- wspominanie nazwy domeny w różnego rodzaju wypowiedziach, wywiadach, na plakatach, bannerach itp. (najlepiej w formie luźnego cytowania wypowiedzi przeczytanej właśnie na tej stronie) - po pierwsze buduje to ruch organiczny, po drugie wypowiedzi takie mają szansę na powtórzenie przez "prawdziwych" dziennikarzy, a tym samym utrwalenie linków do Twojej strony już przez nich jako pierwotne źródło
-
-Pierwsze z tych działań jesteśmy w stanie dla Ciebie zrealizować z pomocą naszych partnerów (albo przekazać Ci do nich bezpośredni kontakt). Pozostałe działania muszą już ściśle bazować na Twoich konkretnych wypowiedziach, stąd musisz się nimi zająć samodzielnie, lub z pomocą własnych asystentów.
-
-Typowy czas potrzebny na skuteczną promocję strony rozpoznawalnej w życiu politycznym i dającej zauważalne korzyści, oceniamy na 1.5 do 2 lat, zakładając intensywne działania opiniotwórcze z Twojej strony.
-
-## Kiedy mógłbym zacząć promować samego siebie, lub moje idee?
-
-Już po pierwszych 4-6 miesiącach działania, strona powinna być na tyle wiarygodna, aby nie być oceniana jako scam - a więc jej włączanie we własną działalność polityczną powinno dawać pozytywne (choć z początku słabo zauważalne) efekty.
-
-Tak naprawdę intensywność efektów bardzo silnie zależy od wydarzeń, których nie da się przewidzieć - np. niedawne zatrucie Odry zwiększyło zainteresowanie czytelników wiadomościami z zakresu polityki ekologicznej rządu o ponad 1000%, a politykom, którzy się w najbardziej kluczowych kilku dniach załapali na narrację "PiS dopuścił do zatrucia Odry", dodało popularność większą, niż wcześniejszy rok intensywnej pracy.
+Z uwagi na powyższe, odradzamy wszelkie działania SEM (jest to niepotrzebne palenie pieniędzy), oraz ograniczenie działań SEO do minimum (do podstawowej widoczności w wyszukiwarkach) - budując przekaz silnie emocjonalny, ruch organiczny jest bezwartościowy, celem jest przyciągnięcie użytkowników już jakoś "striggerowanych", najlepiej poprzez wymianę linków pomiędzy różnymi przekazami, w różnych typach mediów. Jeśli podejdziesz do tego we właściwy sposób, już pod koniec pierwszego miesiąca działania serwisu powinieneś osiągać zauważalne efekty.
 
 ## Ile to realnie kosztuje?
 
 Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
 
-- [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć przygotowywać grunt pod przyszłe, bardziej intensywne działania i budować historię pożądanych treści w Google i innych wyszukiwarkach
-- [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, stanowiący zauważalne wsparcie w budowaniu kariery politycznej** już za 2000 zł netto miesięcznie
-- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej złożonych potrzebach, np. polityków i ugrupowań o poglądach skrajnych, które należy delikatnie "wmasowywać" od różnych stron, na 10 osobnych serwisów informacyjnych
+- [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz na dodatkowych domenach wzmacniać główny przekaz, jak również stworzyć warstwę pośrednią wymiany linków (partner 1 -> agregator 1 -> Ty -> agregator 2 -> partner 2 -> itd.)
+- [serwis informacyjny](Oferta-Serwis-informacyjny) - **podstawowa forma naszej usługi, pojedynczy serwis informacyjny umożliwiający kreowanie własnych treści** już za 2000 zł netto miesięcznie
+- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant docelowy, jeśli efekty Twojej działalności mają być naprawdę wymierne w skali ogólnopolskiej: do 10 osobnych serwisów informacyjnych, które mogą działać jako całkowicie osobne brandy, albo jako działy tematyczne jednego wydawnictwa
