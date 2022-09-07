@@ -6,18 +6,9 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 <img src="https://user-images.githubusercontent.com/11279221/188653634-82833e4b-00b1-47bc-9845-62f0d860b971.png" alt="Społeczność PAYLOAD" width="60%">
 
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb** - czyli np. promowanie newsów o konkretnych giełdach, algorytmach, nowościach z rynku NFT, czy czymkolwiek, co będzie w odpowiedni sposób "ustawiać" świadomość czytelnika względem kryptowalut i NFT.
 
-
-
-Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do Twoich silnych stron jako polityka, oraz do światopoglądu, jaki chcesz pokazać swoim przyszłym wyborcom.**
-
-Mogą to być teksty o dowolnie wybranym zabarwieniu:
-
-- światopoglądowym - od skrajnie lewicowych, przez centrum, po skrajnie populistyczno-prawicowe
-- gospodarczym - od totalnego "czy się stoi czy się leży", przez umiarkowanie lewicujące teksty na poziomie Krytyki Politycznej, przez różne źródła neutralne, aż po Konfederację
-- wojennym - opcja prorosyjska, proukraińska, proniemiecka, lub dowolna, dla której znajdziemy jakieś źródłowe teksty wysokiej jakości
-
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
+W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, dotyczących ponad 100 różnych [dziedzin życia](Lista-dziedzin). Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
