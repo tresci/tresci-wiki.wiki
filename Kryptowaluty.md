@@ -54,7 +54,5 @@ Już po pierwszych 3-4 miesiącach działania (zakładając umiejętne prowadzen
 Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
 
 - [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz "wygrzewać" domeny pomocnicze, którymi planujesz się wspomagać w dłuższej perspektywie, natomiast nie nadaje się on do samodzielnej promocji czegokolwiek w świecie kryptowalut z uwagi na zbyt małą dynamikę - nadal jednak możesz zacząć od takiego agregatora, aby zweryfikować jakość naszych usług
-
 - [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, umożliwiający tworzenie własnego contentu**, już za 2000 zł netto miesięcznie
-
-- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej złożonych potrzebach, np. polityków i ugrupowań o poglądach skrajnych, które należy delikatnie "wmasowywać" od różnych stron, na 10 osobnych serwisów informacyjnych
+- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej złożonych potrzebach, np. chcących wprowadzić na rynek produkt zupełnie nie wpisujący się w trendy i potrzebujących wielostronnej, agresywnej promocji ze strony wielu różnych serwisów informacyjnych
