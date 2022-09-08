@@ -28,7 +28,7 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 5. Weryfikujemy, czy w praktyce wyświetlane treści są zgodne z Twoimi oczekiwaniami. Z reguły okazuje się, że w praktyce trzeba wprowadzić mniejsze lub większe korekty.
 
-6. Strona jako taka jest gotowa - na tym etapie możemy rozpocząć działania SEO i SEM, a także zacząć linkowanie do konkretnych artykułów w social mediach i różnych innych miejscach, aby zacząć budować jej ruch i wiarygodność.
+6. Strona jako taka jest gotowa - na tym etapie możemy ogarnąć podstawowe kwestie SEO, po czym rozpocząć linkowanie do konkretnych artykułów w social mediach i różnych innych miejscach, aby zacząć budować jej ruch i wiarygodność.
 
 
 ## Ile czasu potrzeba, aby wypromować wiarygodne źródło informacji?
@@ -46,9 +46,10 @@ Musisz także zapomnieć o typowych dla innych dziedzin [działaniach SEM](https
 
 Budowanie wiarygodności w branży medycznej można z grubsza podzielić na 2 rodzaje aktywności:
 
-- budowanie nadziei - 
+1. Budowanie nadziei - a więc przekaz nastawiony bezpośrednio na samych chorych, merytoryczny ale koniecznie pisany jak najprostszym językiem. Można do tego wplatać terminologię specjalistyczną, ale trzeba to robić z umiarem - np. jedno pojęcie specjalistyczne w krótszym artykule, maksymalnie 2-3 w dłuższym. Zasada jest prosta: nie epatować takimi pojęciami w sposób, który może czytelnika wystraszyć.
 
-- budowanie wiarygodności przez silnie merytoryczny i weryfikowalny przekaz
+
+2. Budowanie wiarygodności przez silnie merytoryczny i weryfikowalny przekaz
 
 
 
