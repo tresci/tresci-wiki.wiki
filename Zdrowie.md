@@ -46,7 +46,7 @@ Musisz także zapomnieć o typowych dla innych dziedzin [działaniach SEM](https
 
 Budowanie wiarygodności w branży medycznej można z grubsza podzielić na 2 rodzaje aktywności:
 
-1. Budowanie nadziei - a więc przekaz nastawiony bezpośrednio na samych chorych, merytoryczny ale koniecznie pisany jak najprostszym językiem. Można do tego wplatać terminologię specjalistyczną, ale trzeba to robić z umiarem - np. jedno pojęcie specjalistyczne w krótszym artykule, maksymalnie 2-3 w dłuższym. Zasada jest prosta: nie epatować takimi pojęciami w sposób, który może czytelnika wystraszyć.
+1. Budowanie nadziei - a więc przekaz nastawiony bezpośrednio na samych chorych, merytoryczny ale koniecznie pisany jak najprostszym językiem. Można do tego wplatać terminologię specjalistyczną, ale trzeba to robić z umiarem - np. jedno pojęcie specjalistyczne w krótszym artykule, maksymalnie 2-3 w dłuższym. Zasada jest prosta: nie epatować takimi pojęciami w sposób, który może czytelnika wystraszyć - zamiast tego wplatać je w taki sposób, aby miał on poczucie, że przyswajając jakieś trudne pojęcie, zdobywa kontrolę nad swoją chorobą.
 
 
 2. Budowanie wiarygodności przez silnie merytoryczny i weryfikowalny przekaz
