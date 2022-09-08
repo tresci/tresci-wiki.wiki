@@ -48,33 +48,33 @@ Budowanie wiarygodności w branży medycznej można z grubsza podzielić na 2 ro
 
 1. Budowanie nadziei - a więc przekaz nastawiony bezpośrednio na samych chorych, merytoryczny ale koniecznie pisany jak najprostszym językiem. Można do tego wplatać terminologię specjalistyczną, ale trzeba to robić z umiarem - np. jedno pojęcie specjalistyczne w krótszym artykule, maksymalnie 2-3 w dłuższym. Zasada jest prosta: nie epatować takimi pojęciami w sposób, który może czytelnika wystraszyć - zamiast tego wplatać je w taki sposób, aby miał on poczucie, że przyswajając jakieś trudne pojęcie, zdobywa kontrolę nad swoją chorobą.
 
+2. Budowanie wiarygodności przez silnie merytoryczny i weryfikowalny przez specjalistów przekaz - z tym wiąże się dylemat opisany wyżej.
 
-2. Budowanie wiarygodności przez silnie merytoryczny i weryfikowalny przekaz
+Oba typy działań muszą już ściśle bazować na Twoich konkretnych wypowiedziach, stąd musisz się nimi zająć samodzielnie, lub z pomocą własnych asystentów.
 
+Typowy czas potrzebny na skuteczną promocję strony uważanej potem przez specjalistów jest bardzo silnie zależny od trzech głównych czynników:
 
+- odpowiedzi na powyższe pytanie (nowy produkt, czy już przetarte szlaki)
+- ciężaru gatunkowego choroby (zupełnie inaczej postrzegana jest wiarygodność strony o np. ospie wietrznej i o nowotworach)
+- poziomu rewolucyjności Twoich rozwiązań (im bardziej Twój produkt zmienia dotychczasowy stan rzeczy, tym częściej będzie to budzić podejrzenia)
 
+Generalnie można powiedzieć, że stronę dotyczącą poważnych chorób (np. nowotworów) da się wypromować w ciągu od 1 do 3 lat, zakładając intensywne działania również z Twojej strony.
 
+## Kiedy mógłbym zacząć promować swoje produkty?
 
-składają się m.in.:
+Wspomniany umowny okres od 1 do 3 lat zakłada dojście do stanu "przekazywalnej wiarygodności", czyli do stanu, w którym Twoja strona będzie w stanie samodzielnie uwiarygodnić cichą promocję jakiegoś leku, czy innego produktu.
 
-- popularyzacja linków do poszczególnych artykułów w mediach społecznościowych, oraz w komentarzach do innych artykułów (na innych stronach) - przy czym nie tylko samych linków, ale **opinii w różnych sprawach, zawierających link jako naturalne poszerzenie wypowiedzi**
+Natomiast o wiele wcześniej powinna być w stanie dawać efekt synergicznej wiarygodności - czyli treści na tej stronie powinny uwiarygadniać treści z innych stron, z efektem wzajemności. Dlatego w branży medycznej, w pakiecie [agencja informacyjna](Oferta-Agencja-informacyjna) nie ma sensu tworzyć jawnych działów tematycznych - znacznie lepszym pomysłem jest:
 
-- wspominanie nazwy domeny w różnego rodzaju wypowiedziach, wywiadach, na plakatach, bannerach itp. (najlepiej w formie luźnego cytowania wypowiedzi przeczytanej właśnie na tej stronie) - po pierwsze buduje to ruch organiczny, po drugie wypowiedzi takie mają szansę na powtórzenie przez "prawdziwych" dziennikarzy, a tym samym utrwalenie linków do Twojej strony już przez nich jako pierwotne źródło
+- stworzenie 10 osobnych serwisów informacyjnych, o różnych zakresach tematycznych (wspólne mają być tylko te dziedziny, które Cię interesują, ale każdy z serwisów powinien być też obudowany dodatkowymi treściami, aby nie wyglądały one na klony)
+- w każdym w serwisów podejście do danej dziedziny od nieco innej strony, wykreowanie nieco innych problemów, oczekiwań, dyskusji itd.
 
-Pierwsze z tych działań jesteśmy w stanie dla Ciebie zrealizować z pomocą naszych partnerów (albo przekazać Ci do nich bezpośredni kontakt). Pozostałe działania muszą już ściśle bazować na Twoich konkretnych wypowiedziach, stąd musisz się nimi zająć samodzielnie, lub z pomocą własnych asystentów.
-
-Typowy czas potrzebny na skuteczną promocję strony rozpoznawalnej w życiu politycznym i dającej zauważalne korzyści, oceniamy na 1.5 do 2 lat, zakładając intensywne działania opiniotwórcze z Twojej strony.
-
-## Kiedy mógłbym zacząć promować samego siebie, lub moje idee?
-
-Już po pierwszych 4-6 miesiącach działania, strona powinna być na tyle wiarygodna, aby nie być oceniana jako scam - a więc jej włączanie we własną działalność polityczną powinno dawać pozytywne (choć z początku słabo zauważalne) efekty.
-
-Tak naprawdę intensywność efektów bardzo silnie zależy od wydarzeń, których nie da się przewidzieć - np. niedawne zatrucie Odry zwiększyło zainteresowanie czytelników wiadomościami z zakresu polityki ekologicznej rządu o ponad 1000%, a politykom, którzy się w najbardziej kluczowych kilku dniach załapali na narrację "PiS dopuścił do zatrucia Odry", dodało popularność większą, niż wcześniejszy rok intensywnej pracy.
+Jeśli podejdziesz do tego we właściwy sposób, już po 3-6 miesiącach będziesz miał serwisy, które są wiarygodne na tyle, aby wzajemnie, dyskretnie podnosić wiarygodność swoich treści.
 
 ## Ile to realnie kosztuje?
 
 Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
 
-- [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć przygotowywać grunt pod przyszłe, bardziej intensywne działania i budować historię pożądanych treści w Google i innych wyszukiwarkach
-- [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, stanowiący zauważalne wsparcie w budowaniu kariery politycznej** już za 2000 zł netto miesięcznie
-- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów o bardziej złożonych potrzebach, np. polityków i ugrupowań o poglądach skrajnych, które należy delikatnie "wmasowywać" od różnych stron, na 10 osobnych serwisów informacyjnych
+- [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć "rozgrzewać" kolejne domeny, serwując na nich treści o wybranej tematyce
+- [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej opłacalny dla klientów, którzy chcą promować coś, co ma już w Polsce wstępnie przetarte szlaki**, już za 2000 zł netto miesięcznie
+- [agencja informacyjna](Oferta-Agencja-informacyjna) - wariant dla klientów, którzy np. chcą wejść do Polski z zupełnie nieznanym wcześniej lekiem o skuteczności mocno przewyższającej dotychczasowe, albo z innym tematem, nieznanym dla ogółu Polaków, za pomocą nawet 10 osobnych serwisów informacyjnych
