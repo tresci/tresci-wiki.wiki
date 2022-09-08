@@ -52,9 +52,17 @@ Strona demonstracyjna: [autyzmforum.pl](https://autyzmforum.pl/)
 Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 
 - Covid-19
+- Polio
+- stwardnienie rozsiane
 - nowotwory
 - cukrzyca
 - choroby układu pokarmowego
+- choroby nerek
+- choroby płuc
+- choroby oczu
+- rany, urazy, nowoczesne metody wspomagania gojenia
+- tematy ortopedyczne
+- tematy stomatologiczne i logopedyczne
 - tematy związane z ciążą, jej prowadzeniem, oraz problemami z zajśćiem
 - tematy związane z NFZ
 
