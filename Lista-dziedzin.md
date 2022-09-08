@@ -94,6 +94,11 @@ Strona demonstracyjna: [telefony.co.pl](https://telefony.co.pl/)
 - zegarki i opaski sportowe
 - aparaty fotograficzne
 - karty graficzne do gier
+- klawiatury i akcesoria dla graczy
+- chłodzenie i tuning komputera
+- routery dla graczy, systemy Wi-fi mesh
+- monitory profesjonalne
+- klucze sprzętowe (U2F, kryptowalutowe i inne)
 - odkurzacze samobieżne
 - nagłośnienie audiofilskie
 - rowery
