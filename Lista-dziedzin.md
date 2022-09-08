@@ -63,7 +63,7 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 - rany, urazy, nowoczesne metody wspomagania gojenia
 - tematy ortopedyczne
 - tematy stomatologiczne i logopedyczne
-- tematy związane z ciążą, jej prowadzeniem, oraz problemami z zajśćiem
+- tematy związane z ciążą i jej prowadzeniem
 - tematy związane z NFZ
 
 ### Finanse
