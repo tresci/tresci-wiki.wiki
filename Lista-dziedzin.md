@@ -33,13 +33,17 @@ Strona demonstracyjna: [autyzmforum.pl](https://autyzmforum.pl/)
 
 - Zespół Aspergera i spektrum autyzmu
 - autyzm
-- trisomie
-- depresja
+- trisomie i niepełnosprawność intelektualna
+- inne zaburzenia wieku dziecięcego (np. mutyzm wybiórczy)
+- schizofrenia, urojenia prześladowcze
+- zaburzenia osobowości (borderline, choroba afektywna dwubiegunowa)
+- inne przypadki depresji
 - zaburzenia odżywiania na tle psychicznym
 - choroby wieku starczego
 - traumy
 - nerwice
 - uzależnienia
+- choroby urazowe mózgu
 - inne zaburzenia
 - nazwy stosowanych leków i terapii
 
@@ -51,6 +55,7 @@ Strona demonstracyjna: [covid.co.pl](https://covid.co.pl/)
 - nowotwory
 - cukrzyca
 - choroby układu pokarmowego
+- tematy związane z ciążą, jej prowadzeniem, oraz problemami z zajśćiem
 - tematy związane z NFZ
 
 ### Finanse
