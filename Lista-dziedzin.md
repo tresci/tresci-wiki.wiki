@@ -5,10 +5,11 @@ Poniżej znajdziesz pełną listę dziedzin, dla których mamy już teraz utworz
 Strona demonstracyjna: [gwiazdy.media.pl](https://gwiazdy.media.pl/)
 
 - polscy i zagraniczni
-- muzycy
+- muzycy i zespoły
 - aktorzy i inne osoby związane z przemysłem filmowym
-- osoby znane z bycia znanymi
+- osoby znane z bycia znanymi (influencerzy, WAGs i inni)
 - filmy i seriale
+- gatunki i trendy muzyczne
 - wydarzenia muzyczne
 - konkursy, programy reality show i inne celebryckie
 
