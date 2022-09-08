@@ -6,19 +6,15 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 <img src="https://user-images.githubusercontent.com/11279221/188707731-b4d8cce7-62be-48d2-a3d3-c304759f6f7c.png" alt="Autyzmforum.pl" width="60%">
 
-Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do Twoich silnych stron jako polityka, oraz do światopoglądu, jaki chcesz pokazać swoim przyszłym wyborcom.**
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - możemy np. wielokrotnie wzmocnić intensywność informowania Polaków o odpowiednich chorobach czy dolegliwościach.**
 
-Mogą to być teksty o dowolnie wybranym zabarwieniu:
+Możemy przy tym bardzo dokładnie zawęzić listę tematów - tak aby dopasować przekaz dokładnie do tych chorób, dla których w dalszej kolejności chciałbyś zaoferować jakąś pomoc: leki, usługi terapeutyczne itp.
 
-- światopoglądowym - od skrajnie lewicowych, przez centrum, po skrajnie populistyczno-prawicowe
-- gospodarczym - od totalnego "czy się stoi czy się leży", przez umiarkowanie lewicujące teksty na poziomie Krytyki Politycznej, przez różne źródła neutralne, aż po Konfederację
-- wojennym - opcja prorosyjska, proukraińska, proniemiecka, lub dowolna, dla której znajdziemy jakieś źródłowe teksty wysokiej jakości
-
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
+W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, w tym dotyczących dziesiątek różnych chorób i dziedzin medycyny. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
-1. Zaczynamy od **dogadania Twojej szczegółowej wizji na karierę polityczną**, oraz dopasowania do niej odpowiednich źródeł danych - takich, których światopogląd wyrażany w kolejnych artykułach będzie się pokrywać z przekazem, z jakim chcesz dopierać do wyborców.
+1. Zaczynamy od **dogadania Twoich szczegółowych celów biznesowych**, jakie chciałbyś osiągnąć dzięki tego typu promocji, oraz dopasowania do nich odpowiednich źródeł danych - tak, aby nie rozwadniać przekazu chorobami, w przypadku których nie jesteś w stanie pomóc.
 
 2. Następnie **omawiamy Twoją wizję artystyczną**:
 
@@ -37,11 +33,28 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 ## Ile czasu potrzeba, aby wypromować wiarygodne źródło informacji?
 
-O ile samo uruchomienie nowej strony da się zrealizować w ciągu jednego dnia, o tyle budowanie wiarygodności jest procesem długotrwałym - zwłaszcza dla stron o charakterze politycznym lub opiniotwórczym, gdzie sporo czytelników samodzielnie weryfikuje wiek strony, jej popularność, realne istnienie wydawcy itd.
+O ile samo uruchomienie nowej strony da się zrealizować w ciągu jednego dnia, o tyle budowanie wiarygodności jest procesem potencjalnie długotrwałym - chociaż tak naprawdę zależy to od jednego podstawowego pytania:
 
-Na budowanie wiarygodności składają się m.in.:
+- chcesz wejść na polski rynek z czymś zupełnie nowym?
+- czy chcesz wzmocnić sprzedaż czegoś, co ma już przetarte szlaki?
 
-- działania SEO i SEM, prowadzące do uzyskania widoczności i w miarę dobrych pozycji w wyszukiwarkach (głównie Google) - nie muszą to być koniecznie pierwsze strony, w zupełności wystarczy aby Twoja strona dla wielu fraz związanych z jej tematyką znajdowała się w pierwszej setce wyników
+W tym drugim przypadku jest o tyle łatwo, że możesz budować wiarygodność, linkując po prostu do innych stron, które potwierdzą Twój przekaz, ale nie oferują sprzedaży żadnych produktów.
+
+Gorzej z tym pierwszym przypadkiem. Nawet jeśli np. nowy lek dostępny jest w innych krajach, to zasadnicza większość odniesień do materiałów zagranicznych będzie zawierać słownictwo mocno specjalistyczne - a to będzie przekraczać możliwości samodzielnej weryfikacji Twojego przekazu przez kogokolwiek, może poza lekarzami. Oznacza to, że jesteś zdany wyłącznie na siebie.
+
+Musisz także zapomnieć o typowych dla innych dziedzin [działaniach SEM](https://www.gov.pl/web/zdrowie/reklama-lekow), z uwagi na ograniczenia prawne, a działania SEO ograniczyć do minimum zapewniającego podstawową widoczność w wyszukiwarkach.
+
+Budowanie wiarygodności w branży medycznej można z grubsza podzielić na 2 rodzaje aktywności:
+
+- budowanie nadziei - 
+
+- budowanie wiarygodności przez silnie merytoryczny i weryfikowalny przekaz
+
+
+
+
+
+składają się m.in.:
 
 - popularyzacja linków do poszczególnych artykułów w mediach społecznościowych, oraz w komentarzach do innych artykułów (na innych stronach) - przy czym nie tylko samych linków, ale **opinii w różnych sprawach, zawierających link jako naturalne poszerzenie wypowiedzi**
 
