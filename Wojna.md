@@ -37,9 +37,9 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 ## Ile czasu potrzeba, aby wypromować wiarygodne źródło informacji?
 
-Sposób budowania wiarygodności w tej "branży" bardzo ściśle zależy od linii polaryzacyjnej, wokół której chcesz tą wiarygodność budować. Przykładowo, treści:
-
 <img src="https://tresci.net/img/custom/czolg-duzy.png" align="right">
+
+Sposób budowania wiarygodności w tej "branży" bardzo ściśle zależy od linii polaryzacyjnej, wokół której chcesz tą wiarygodność budować. Przykładowo, treści:
 
 - o charakterze wojskowo-wojennym
 - związane z Ukrainą i tematyką uchodźców (niekoniecznie z Ukrainy)
