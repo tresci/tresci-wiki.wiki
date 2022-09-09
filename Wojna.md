@@ -39,6 +39,8 @@ W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszy
 
 Sposób budowania wiarygodności w tej "branży" bardzo ściśle zależy od linii polaryzacyjnej, wokół której chcesz tą wiarygodność budować. Przykładowo, treści:
 
+<img src="https://tresci.net/img/custom/czolg-duzy.png" align="right">
+
 - o charakterze wojskowo-wojennym
 - związane z Ukrainą i tematyką uchodźców (niekoniecznie z Ukrainy)
 - inne budujące narrację negatywną wobec kogokolwiek
