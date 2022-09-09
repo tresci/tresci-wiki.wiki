@@ -46,3 +46,11 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 3. Chcesz wypromować produkt (np. nową kryptowalutę), który wymaga wielokanałowej promocji na zupełnie różnych polach.
 
 4. Chcesz zauważalnie wpłynąć na polaryzację społeczną w jakiejś sprawie (np. aborcja, Rosja vs Ukraina) na skalę całej Polski.
+
+
+#### chcesz zacząć od czegoś tańszego?
+
+Chciałbyś na początku zweryfikować jakość naszych usług? A także zacząć na spokojnie "wygrzewać" posiadane domeny, zanim przejdziesz do działań na pełną skalę? Nie ma problemu. Zobacz nasze pozostałe usługi:
+
+- [serwis informacyjny](Oferta-Serwis-informacyjny) - np. jeśli chcesz promować niego bardziej mainstreamowe poglądy lub produkty i wystarczy Ci tylko jeden, umiejętnie poprowadzony serwis informacyjny
+- [agregator newsów](Oferta-Agregator-newsow) - to najtańszy wariant, w którym już za 200 zł netto miesięcznie będziesz mógł budować historię treści na swoich domenach
