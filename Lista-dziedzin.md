@@ -185,7 +185,7 @@ Strona demonstracyjna: [moj.powiat.pl](https://moj.powiat.pl/)
 - polityka regionalna
 - sport regionalny
 - przetargi
-- remonty dróg
+- stan i remonty dróg, tematy związane z komunikacją miejską
 - lokalne imprezy i obchody uroczystości
    - powtarzalne, ale o lokalnej specyfice, np. dożynki
    - specyficzne dla poszczególnych powiatów i gmin, np. Bieg Dzika
