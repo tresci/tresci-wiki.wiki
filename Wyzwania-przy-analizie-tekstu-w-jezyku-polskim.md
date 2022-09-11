@@ -67,7 +67,7 @@ Przykładowo, tekst może wspominać o kontrowersjach wokół teledysku do utwor
 
 Przykłady:
 
-- zespół [Guns N' Roses](https://pl.wikipedia.org/wiki/Guns_N%E2%80%99_Roses), w Polsce często błędnie zapisywany jako Guns'n'Roses, lub w jeszcze innej formie
+- zespół [Guns N' Roses](https://pl.wikipedia.org/wiki/Guns_N%E2%80%99_Roses), w Polsce często błędnie zapisywany jako [Guns'N'Roses](https://dziendobry.tvn.pl/styl-zycia/hobby/muzyka-lat-80-najwieksze-przeboje-i-wykonawcy-da300052), Guns'n'Roses, lub w jeszcze innej formie
 - nazwiska Jankowska-Cieślak ale już Gąsienica Makowski - jakiej formy się spodziewać? jak obsłużyć formę ze spacją, gdy pomiędzy członami następuje koniec linii?
 - zagraniczne nazwiska z sufiksami pomiędzy imieniem a pierwszym członem nazwiska, np. [Ursula von der Leyen](https://pl.sawakinome.com/articles/words/difference-between-von-and-van-3.html) (bywają skracane i odmieniane na wiele sposobów) - które człony odmieniają się przez przypadki bądź cokolwiek innego?
 - zagraniczne podwójne imiona typu Jean-Claude - odmiana ma dotyczyć tylko ostatniego członu imienia, czy wszystkich członów? np. [Jeana-Claude'a](https://amu.edu.pl/nauka/popularyzacja-nauki/wyklady-otwarte/wyklady-otwarte-prof.-jeana-claudea-kaufmanna) vs [Jean-Claude'a](https://pl.wikipedia.org/wiki/Komisja_Jean-Claude%E2%80%99a_Junckera))
