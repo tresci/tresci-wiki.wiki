@@ -1,6 +1,6 @@
 ## Twój własny agregator newsów
 
-Pojedynczy serwis informacyjny działający w trybie agregatora newsów - podobnie do np. [Wykop.pl](https://www.wykop.pl/).
+Pojedynczy serwis informacyjny **w Twojej własnej domenie**, działający w trybie agregatora newsów - podobnie do np. [Wykop.pl](https://www.wykop.pl/).
 
 #### cena
 
