@@ -1,7 +1,7 @@
 **Zacznijmy od podsumowania naszej usługi w kilku prostych punktach:**
 
-1. Indeksujemy artykuły z ponad tysiąca różnych stron z Internetu.
-2. Skupiamy się tylko na języku polskim. I tylko na nim, za to [porządnie](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim).
+1. Indeksujemy artykuły z prawie 3 tysięcy różnych stron z Internetu.
+2. Skupiamy się **na języku polskim**. I tylko na nim, za to [porządnie](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim).
 3. Dokładnie analizujemy te artykuły i opisujemy je różnymi parametrami (np. treści polityczne, orientacja neoliberalna).
 4. **Tworzymy dla naszych klientów dedykowane serwisy informacyjne o pożądanym profilu treści. Naszą wartością dodaną jest możliwość bardzo precyzyjnego dostrojenia profilu artykułów do potrzeb klienta**, np. tylko artykuły ze zdjęciem dobrej jakości i długą, merytoryczną treścią, przedstawiające określone poglądy polityczne.
 5. Dostarczamy też klientom narzędzia do automatycznej transformacji oryginalnych artykułów tak, aby treści w ich serwisach informacyjnych były zawsze unikalne.
