@@ -1,6 +1,6 @@
 **Zacznijmy od podsumowania naszej usługi w kilku prostych punktach:**
 
-1. Indeksujemy artykuły z prawie 3 tysięcy różnych stron z Internetu.
+1. Indeksujemy artykuły z ponad 4 tysięcy różnych stron z Internetu.
 2. Skupiamy się **na języku polskim**. I tylko na nim, za to [porządnie](Wyzwania-przy-analizie-tekstu-w-jezyku-polskim).
 3. Dokładnie analizujemy te artykuły i opisujemy je różnymi parametrami (np. treści polityczne, orientacja neoliberalna).
 4. **Tworzymy dla naszych klientów dedykowane serwisy informacyjne o pożądanym profilu treści. Naszą wartością dodaną jest możliwość bardzo precyzyjnego dostrojenia profilu artykułów do potrzeb klienta**, np. tylko artykuły ze zdjęciem dobrej jakości i długą, merytoryczną treścią, przedstawiające określone poglądy polityczne.
@@ -108,7 +108,7 @@ Dzięki bardzo niewielkiej liczbie zmian w raz zindeksowanych treściach, a dzi�
 
 - ponad 20 stron demonstracyjnych
 - działający przez cały czas importer
-- 780 skonfigurowanych źródeł, 112 tysięcy zindeksowanych artykułów
+- ponad 4000 skonfigurowanych źródeł, ok. 1,5 miliona zindeksowanych artykułów
 - różne integracje zewnętrzne
 - niniejsza strona
 - i jeszcze kilka narzędzi wewnętrznych
