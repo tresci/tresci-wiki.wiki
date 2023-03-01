@@ -10,7 +10,7 @@ Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania
 
 Możemy przy tym bardzo dokładnie zawęzić listę tematów - tak aby dopasować przekaz dokładnie do tych chorób, dla których w dalszej kolejności chciałbyś zaoferować jakąś pomoc: leki, usługi terapeutyczne itp.
 
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, w tym dotyczących dziesiątek różnych chorób i dziedzin medycyny. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
+W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych i krótszych, lepszej i gorszej jakości, w tym dotyczących dziesiątek różnych chorób i dziedzin medycyny. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
