@@ -14,7 +14,7 @@ Mogą to być teksty o dowolnie wybranym zabarwieniu:
 - gospodarczym - od totalnego "czy się stoi czy się leży", przez umiarkowanie lewicujące teksty na poziomie Krytyki Politycznej, przez różne źródła neutralne, aż po Konfederację
 - wojennym - opcja prorosyjska, proukraińska, proniemiecka, lub dowolna, dla której znajdziemy jakieś źródłowe teksty wysokiej jakości
 
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
+W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
