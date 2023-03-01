@@ -14,7 +14,7 @@ Mogą to być teksty o dowolnie wybranym zabarwieniu:
 - gospodarczym - nt. realnego, bieżącego wpływu tego kraju na różne doraźne korzyści Polski i Polaków (np. [pieniądze z KPO](Lista-dziedzin#polityka) blokowane przez zagranicznych polityków)
 - wojennym - korzystającym z argumentów patriotycznych (w szczególności nt. różnych starych konfliktów: Hitler, OUN-UPA)
 
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
+W naszym portfolio mamy ponad 4 tysiące źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
