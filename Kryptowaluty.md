@@ -8,7 +8,7 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb** - czyli np. promowanie newsów o konkretnych giełdach, algorytmach, nowościach z rynku NFT, czy czymkolwiek, co będzie w odpowiedni sposób "ustawiać" świadomość czytelnika względem kryptowalut i NFT.
 
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, dotyczących ponad 100 różnych [dziedzin życia](Lista-dziedzin). Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
+W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych i krótszych, lepszej i gorszej jakości, dotyczących ponad 100 różnych [dziedzin życia](Lista-dziedzin). Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
 
 ## Jak wygląda współpraca z nami?
 
