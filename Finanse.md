@@ -8,7 +8,7 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb** - czyli np. uwypuklanie silnych stron spółek z Twojego portfela.
 
-W naszym portfolio mamy prawie 800 źródeł artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach. Przede wszystkim jednak, dzięki nam będziesz mógł **tworzyć własne artykuły** i "wstrzykiwać" je do strumienia informacyjnego.
+W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach. Przede wszystkim jednak, dzięki nam będziesz mógł **tworzyć własne artykuły** i "wstrzykiwać" je do strumienia informacyjnego.
 
 ## Jak wygląda współpraca z nami?
 
