@@ -6,7 +6,7 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 <img src="https://user-images.githubusercontent.com/11279221/188707731-b4d8cce7-62be-48d2-a3d3-c304759f6f7c.png" alt="Autyzmforum.pl" width="60%">
 
-Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - możemy np. wielokrotnie wzmocnić intensywność informowania Polaków o odpowiednich chorobach czy dolegliwościach.**
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](https://blog.polskie.ai/dziedziny-w-ktorych-specjalizuja-sie-modele-polskie-ai/) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - możemy np. wielokrotnie wzmocnić intensywność informowania Polaków o odpowiednich chorobach czy dolegliwościach.**
 
 Możemy przy tym bardzo dokładnie zawęzić listę tematów - tak aby dopasować przekaz dokładnie do tych chorób, dla których w dalszej kolejności chciałbyś zaoferować jakąś pomoc: leki, usługi terapeutyczne itp.
 
@@ -22,7 +22,7 @@ W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych 
    - możesz wybrać [dowolny inny szablon html](https://themeforest.net/category/site-templates/entertainment) - ta opcja jest nieco droższa, gdyż wymaga ręcznego dopasowania szablonu, przemyślenia układu treści na stronie itp. (w zależności od Twojej wizji, może to zająć od kilkunastu do kilkuset godzin pracy)
    - możesz też połączyć nasze treści z już istniejącą stroną na bazie Wordpressa lub Joomli
 
-3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](Konfiguracja-techniczna) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
+3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](https://blog.polskie.ai/modele-wspolpracy-z-polskie-ai/) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
 
 4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](Dedykowana-spolka), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Możemy też użyć do tego jakiejś gotowej spółki, jeśli już ją posiadasz.
 
@@ -73,7 +73,7 @@ Jeśli podejdziesz do tego we właściwy sposób, już po 3-6 miesiącach będzi
 
 ## Ile to realnie kosztuje?
 
-Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
+Oferujemy [3 poziomy usług](https://polskie.ai/cennik.html):
 
 - [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć "rozgrzewać" kolejne domeny, serwując na nich treści o wybranej tematyce
 - [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej opłacalny dla klientów, którzy chcą promować coś, co ma już w Polsce wstępnie przetarte szlaki**, już za 2000 zł netto miesięcznie
