@@ -6,7 +6,7 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 <img src="https://user-images.githubusercontent.com/11279221/188652321-c24ddcc4-342b-475a-9379-a22abaf3e40f.png" alt="Gieldowe.media.pl" width="60%">
 
-Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb** - czyli np. uwypuklanie silnych stron spółek z Twojego portfela.
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](https://blog.polskie.ai/dziedziny-w-ktorych-specjalizuja-sie-modele-polskie-ai/) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb** - czyli np. uwypuklanie silnych stron spółek z Twojego portfela.
 
 W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach. Przede wszystkim jednak, dzięki nam będziesz mógł **tworzyć własne artykuły** i "wstrzykiwać" je do strumienia informacyjnego.
 
