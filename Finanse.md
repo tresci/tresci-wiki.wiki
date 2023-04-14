@@ -20,7 +20,7 @@ W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych 
    - możesz wybrać [dowolny inny szablon html](https://themeforest.net/category/site-templates/entertainment) - ta opcja jest nieco droższa, gdyż wymaga ręcznego dopasowania szablonu, przemyślenia układu treści na stronie itp. (w zależności od Twojej wizji, może to zająć od kilkunastu do kilkuset godzin pracy)
    - możesz też połączyć nasze treści z już istniejącą stroną na bazie Wordpressa lub Joomli
 
-3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](Konfiguracja-techniczna) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
+3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](https://blog.polskie.ai/modele-wspolpracy-z-polskie-ai/) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
 
 4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](Dedykowana-spolka), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Możemy też użyć do tego jakiejś gotowej spółki, jeśli już ją posiadasz.
 
@@ -45,7 +45,7 @@ Typowy czas potrzebny na skuteczną promocję strony, która nie będzie przez i
 
 ## Ile to realnie kosztuje?
 
-Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
+Oferujemy [3 poziomy usług](https://polskie.ai/cennik.html):
 
 - [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz zacząć przygotowywać grunt pod przyszłe, bardziej intensywne działania i budować historię pożądanych treści w Google i innych wyszukiwarkach
 - [serwis informacyjny](Oferta-Serwis-informacyjny) - **wariant najbardziej optymalny dla większości klientów, umożliwiający publikowanie własnych artykułów i kreowanie sprzyjających sytuacji inwestycyjnych** już za 2000 zł netto miesięcznie
