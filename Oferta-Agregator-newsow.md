@@ -11,7 +11,7 @@ Pojedynczy serwis informacyjny **w Twojej własnej domenie**, działający w try
 
 #### zalety
 
-- **możliwość ścisłego [dopasowania tematyki](Lista-dziedzin) prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
+- **możliwość ścisłego [dopasowania tematyki](https://blog.polskie.ai/dziedziny-w-ktorych-specjalizuja-sie-modele-polskie-ai/) prezentowanych artykułów do Twoich potrzeb** (np. nadania odpowiedniego kierunku politycznego)
 - szybkie uruchomienie
 
 #### ograniczenia
