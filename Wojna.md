@@ -6,12 +6,12 @@ Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich]
 
 <img src="https://user-images.githubusercontent.com/11279221/188653962-c07333f3-78af-4caa-b2f1-0a6b583b1b5b.png" alt="Ukraina.co.pl" width="60%">
 
-Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](Lista-dziedzin) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do narracji politycznej i etnicznej, jaką chcesz wzmacniać.**
+Przewagą naszych serwisów jest **możliwość bardzo [precyzyjnego dopasowania](https://blog.polskie.ai/dziedziny-w-ktorych-specjalizuja-sie-modele-polskie-ai/) ich zawartości (czyli prezentowanych tam newsów) do Twoich potrzeb - czyli np. do narracji politycznej i etnicznej, jaką chcesz wzmacniać.**
 
 Mogą to być teksty o dowolnie wybranym zabarwieniu:
 
 - światopoglądowym - wykorzystujące pozytywne lub negatywne zwyczaje, z którymi utożsamiany jest dany kraj lub jego społeczeństwo (np. alkoholicy, złodzieje samochodów, świetni kochankowie, mistrzowie kuchni itd.)
-- gospodarczym - nt. realnego, bieżącego wpływu tego kraju na różne doraźne korzyści Polski i Polaków (np. [pieniądze z KPO](Lista-dziedzin#polityka) blokowane przez zagranicznych polityków)
+- gospodarczym - nt. realnego, bieżącego wpływu tego kraju na różne doraźne korzyści Polski i Polaków (np. [pieniądze z KPO](https://blog.polskie.ai/dziedziny-w-ktorych-specjalizuja-sie-modele-polskie-ai/#polityka) blokowane przez zagranicznych polityków)
 - wojennym - korzystającym z argumentów patriotycznych (w szczególności nt. różnych starych konfliktów: Hitler, OUN-UPA)
 
 W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych i krótszych, lepszej i gorszej jakości, prezentujących cały przekrój poglądów. Możemy w dowolny sposób dobierać te artykuły, nie tylko na poziomie całego serwisu, ale nawet osobno w jego różnych miejscach.
@@ -26,7 +26,7 @@ W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych 
    - możesz wybrać [dowolny inny szablon html](https://themeforest.net/category/site-templates/entertainment) - ta opcja jest nieco droższa, gdyż wymaga ręcznego dopasowania szablonu, przemyślenia układu treści na stronie itp. (w zależności od Twojej wizji, może to zająć od kilkunastu do kilkuset godzin pracy)
    - możesz też połączyć nasze treści z już istniejącą stroną na bazie Wordpressa lub Joomli
 
-3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](Konfiguracja-techniczna) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
+3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [pomocy Twojej lub Twojego informatyka](https://blog.polskie.ai/modele-wspolpracy-z-polskie-ai/) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
 
 4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](Dedykowana-spolka), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Możemy też użyć do tego jakiejś gotowej spółki, jeśli już ją posiadasz.
 
@@ -53,7 +53,7 @@ Z uwagi na powyższe, odradzamy wszelkie działania SEM (jest to niepotrzebne pa
 
 ## Ile to realnie kosztuje?
 
-Oferujemy [3 poziomy usług](https://tresci.net/cennik.html):
+Oferujemy [3 poziomy usług](https://polskie.ai/cennik.html):
 
 - [agregator newsów](Oferta-Agregator-newsow) - czyli tryb, w którym już za 200 zł netto miesięcznie możesz na dodatkowych domenach wzmacniać główny przekaz, jak również stworzyć warstwę pośrednią wymiany linków (partner 1 -> agregator 1 -> Ty -> agregator 2 -> partner 2 -> itd.)
 - [serwis informacyjny](Oferta-Serwis-informacyjny) - **podstawowa forma naszej usługi, pojedynczy serwis informacyjny umożliwiający kreowanie własnych treści** już za 2000 zł netto miesięcznie
