@@ -4,7 +4,7 @@ Grupa tematycznych serwisów informacyjnych z pełnymi, odbrandowanymi wersjami 
 
 #### cena
 
-- **18000 zł netto miesięcznie**
+- **20000 zł netto miesięcznie**
 - umowa na minimum 4 miesiące (płatność z góry za pierwszy miesiąc, z dołu na wszystkie kolejne)
 
 #### zalety
