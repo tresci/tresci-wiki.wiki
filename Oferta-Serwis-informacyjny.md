@@ -7,7 +7,7 @@ Pojedynczy serwis informacyjny z pełnymi, odbrandowanymi wersjami artykułów.
 - **2000 zł netto miesięcznie**
 - 20000 zł netto rocznie
 - możliwość przejścia na [wyższy pakiet](Oferta-Agencja-informacyjna)
-- założenie i obsługa [dedykowanej spółki](Dedykowana-spolka) płatne osobno (możemy też skorzystać z już istniejącej spółki, jeśli taką posiadasz)
+- założenie i obsługa [dedykowanej spółki](https://blog.polskie.ai/jak-dedykowana-spolka-moze-podniesc-twoja-wiarygodnosc/) płatne osobno (możemy też skorzystać z już istniejącej spółki, jeśli taką posiadasz)
 
 #### zalety
 
