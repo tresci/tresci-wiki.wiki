@@ -22,7 +22,7 @@ W naszym portfolio mamy **ponad 4 tysiące źródeł** artykułów: dłuższych 
 
 3. **Uruchamiamy Twoją stronę.** Na tym etapie będziemy potrzebowali [Twojej pomocy](https://blog.polskie.ai/modele-wspolpracy-z-polskie-ai/) (ze względów prawnych, zasoby takie jak domena czy adres IP, będą musiały być zarejestrowane albo na Ciebie, albo na jakiś osobny podmiot).
 
-4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](Dedykowana-spolka), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Możemy też użyć do tego jakiejś gotowej spółki, jeśli już ją posiadasz.
+4. Jeśli masz odpowiedni budżet, rejestrujemy [osobną spółkę z o.o.](https://blog.polskie.ai/jak-dedykowana-spolka-moze-podniesc-twoja-wiarygodnosc/), która będzie właścicielem strony i wszystkich powiązanych zasobów. Wówczas spółka ta bierze na siebie wszystkie problemy związane z prawami autorskimi, czy czymkolwiek innym. Możemy też użyć do tego jakiejś gotowej spółki, jeśli już ją posiadasz.
 
 5. Weryfikujemy, czy w praktyce wyświetlane treści są zgodne z Twoimi oczekiwaniami. Z reguły okazuje się, że w praktyce trzeba wprowadzić mniejsze lub większe korekty.
 
