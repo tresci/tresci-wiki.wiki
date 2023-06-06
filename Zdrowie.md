@@ -2,7 +2,7 @@
 
 ##### ...ale i dla Twoich produktów znajdzie się miejsce!
 
-Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://autyzmforum.pl/) lub [takich](https://covid.co.pl/):
+Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://zdrowie.co.pl/):
 
 <img src="https://user-images.githubusercontent.com/11279221/188707731-b4d8cce7-62be-48d2-a3d3-c304759f6f7c.png" alt="Autyzmforum.pl" width="60%">
 
