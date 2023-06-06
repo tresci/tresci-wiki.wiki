@@ -2,7 +2,7 @@
 
 ##### ...a nie masz żadnej wiedzy insiderskiej?
 
-Nasza specjalność to budowanie serwisów informacyjnych. Na przykład [takich](https://gieldowe.media.pl/):
+Nasza specjalność to budowanie serwisów informacyjnych: [mniejszych](https://gieldowe.media.pl/) i [większych](https://gospodarka.sos.pl/).
 
 <img src="https://user-images.githubusercontent.com/11279221/188652321-c24ddcc4-342b-475a-9379-a22abaf3e40f.png" alt="Gieldowe.media.pl" width="60%">
 
